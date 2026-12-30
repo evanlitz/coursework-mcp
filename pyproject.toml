@@ -1,6 +1,6 @@
 [project]
 name = "coursework-mcp"
-version = "0.1.0"
+version = "0.1.1"
 description = "An MCP server that helps AI assistants choose algorithms from my graduate coursework, cite the lecture, and ask before going beyond it"
 readme = "README.md"
 license = "MIT"
@@ -9,7 +9,8 @@ keywords = ["mcp", "algorithms", "machine-learning", "semantic-search"]
 authors = [
     { name = "Evan Litzer", email = "evan@litzer.com" }
 ]
-requires-python = ">=3.12"
+# onnxruntime, which fastembed needs, has no build for 3.15 yet.
+requires-python = ">=3.12,<3.15"
 dependencies = [
     "anyio>=4.5",
     # Capped because the length check uses its tokenizer, which isn't part of its documented interface.

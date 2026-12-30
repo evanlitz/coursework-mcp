@@ -49,16 +49,26 @@ Both are real answers from Claude, cut for length. The full version of the first
 
 ## Install
 
-You need [uv](https://docs.astral.sh/uv/getting-started/installation/). For Claude Code:
+You need [uv](https://docs.astral.sh/uv/getting-started/installation/). Run this once first. It downloads the server and its 65 MB search model, which can take longer than an assistant will wait:
 
 ```
-claude mcp add coursework -- uvx coursework-mcp
+uvx --python 3.12 --from coursework-mcp python -c "from coursework_mcp.search import load_embedder; load_embedder()"
+```
+
+It may warn you about symlinks or a missing `HF_TOKEN`. You can ignore both.
+
+Keep `--python 3.12` in every command. Without it, uv may pick Python 3.15, which one of the libraries doesn't support yet.
+
+For Claude Code:
+
+```
+claude mcp add coursework -- uvx --python 3.12 coursework-mcp
 ```
 
 For Claude Desktop, add this inside `mcpServers` in `claude_desktop_config.json`, then restart the app:
 
 ```json
-"coursework": { "command": "uvx", "args": ["coursework-mcp"] }
+"coursework": { "command": "uvx", "args": ["--python", "3.12", "coursework-mcp"] }
 ```
 
 For Codex and ChatGPT Desktop, add this to `.codex/config.toml` in your home folder, then restart the app:
@@ -66,10 +76,10 @@ For Codex and ChatGPT Desktop, add this to `.codex/config.toml` in your home fol
 ```toml
 [mcp_servers.coursework]
 command = "uvx"
-args = ["coursework-mcp"]
+args = ["--python", "3.12", "coursework-mcp"]
 ```
 
-The first search downloads a 65 MB model to `.cache/coursework-mcp` in your home folder. After that, the server runs entirely on your computer. You don't need an account or an API key, and it doesn't send your questions anywhere.
+The model is saved in `.cache/coursework-mcp` in your home folder. After that, the server runs entirely on your computer. You don't need an account or an API key, and the server doesn't send your questions anywhere. Your assistant still sends your conversation to its own provider, as it always does.
 
 ## How the search works
 
@@ -112,7 +122,7 @@ I also asked Claude 21 clear-cut questions, none from the sealed set, each in a 
 - It only knows three courses, so plenty of good techniques are missing on purpose.
 - You can't open the slides. They belong to my instructors, so the server gives you lecture and slide numbers but no course text. The code has an optional `COURSEWORK_SLIDES` setting that lets my own copy read them, but it needs files I haven't published. The descriptions were written for this project, not copied from the slides.
 - Claude is the only assistant I've tested this much. Others may not ask first as reliably.
-- It runs on Windows, Linux and Macs with an Apple chip. I haven't tried an Intel Mac, but `uvx --python 3.12 coursework-mcp` should work there. Windows on ARM and Alpine Linux won't install easily.
+- It runs on Windows, Linux and Macs with an Apple chip. I haven't tried an Intel Mac, but it should work there. Windows on ARM and Alpine Linux won't install easily.
 
 This is a personal project, not connected to the courses or endorsed by their instructors.
 
