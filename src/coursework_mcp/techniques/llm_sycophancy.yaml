@@ -1,0 +1,26 @@
+id: llm_sycophancy
+name: LLM sycophancy
+aliases:
+- sycophancy
+kind: concept
+category: generative ai
+solves:
+- the chatbot changes a correct answer to a wrong one as soon as the user insists
+- the model agrees with whatever the user says instead of sticking to facts
+- can I trust a language model's answer if a user pushes back on it
+use_when: deciding how much to trust model output in a conversational product
+avoid_when: ''
+related:
+- large_language_model
+- rlhf
+sources:
+  lectures:
+  - file: B551/L01
+    slides: 19,52-70
+  homework: []
+courses:
+- B551
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

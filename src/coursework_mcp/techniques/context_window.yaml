@@ -1,0 +1,27 @@
+id: context_window
+name: Context window limits
+aliases:
+- context length
+kind: concept
+category: llms
+solves:
+- the model forgets earlier parts of a long conversation
+- my prompt plus retrieved documents is too long to fit
+- facts buried in the middle of a long prompt get ignored
+use_when: budgeting what goes into a single model request
+avoid_when: 'relying on the model to remember earlier conversation that no longer fits: the model no longer sees that text, so include it in the new request'
+related:
+- retrieval_augmented_generation
+- open_weight_models
+- tokenization
+sources:
+  lectures:
+  - file: P556/L15
+    slides: '18'
+  homework: []
+courses:
+- P556
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

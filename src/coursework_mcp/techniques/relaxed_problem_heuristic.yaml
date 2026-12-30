@@ -1,0 +1,32 @@
+id: relaxed_problem_heuristic
+name: Relaxed-problem heuristics
+aliases: []
+kind: technique
+category: search
+solves:
+- I need a distance-to-goal estimate for a puzzle and don't know where to get one
+- drop some of the rules to get an easier version of the problem whose answer estimates the real one
+- pick between two estimates, or combine them, to make the search faster without losing optimality
+use_when: designing an estimate for A* or a planner
+avoid_when: the relaxed problem is itself expensive to solve
+related:
+- admissible_heuristic
+- a_star
+- strips_planning
+sources:
+  lectures:
+  - file: B551/L03
+    slides: 25-32
+  - file: B551/L07
+    slides: 43-45
+  homework:
+  - file: B551/hw1
+    problem: US road trip planner
+  - file: B551/hw2
+    problem: robot planning with a key and locked doors
+courses:
+- B551
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

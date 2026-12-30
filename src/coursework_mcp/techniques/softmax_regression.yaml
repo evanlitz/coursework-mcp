@@ -1,0 +1,32 @@
+id: softmax_regression
+name: Softmax regression
+aliases:
+- multinomial logistic regression
+kind: technique
+category: classification
+solves:
+- pick exactly one of several categories and get a probability for each
+- turn raw scores into probabilities that add up to one
+use_when: classes are mutually exclusive
+avoid_when: 'items can carry several labels at once: use multilabel_classification'
+related:
+- logistic_regression
+- cross_entropy
+- one_vs_rest
+sources:
+  lectures:
+  - file: P556/L08
+    slides: 2-5,9-11
+  - file: P556/L15
+    slides: '4'
+  homework:
+  - file: P556/hw2
+    problem: classifying rocks
+  - file: P556/hw2
+    problem: predicting the age of abalone
+courses:
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

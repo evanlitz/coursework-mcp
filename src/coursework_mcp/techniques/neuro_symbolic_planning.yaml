@@ -1,0 +1,27 @@
+id: neuro_symbolic_planning
+name: Neuro-symbolic and LLM-Modulo planning
+aliases:
+- LLM-Modulo
+kind: technique
+category: generative ai
+solves:
+- the language model writes plans that look fine but break constraints over many steps
+- have the model propose and a rule-based checker verify, looping until the plan is valid
+- translate a plain-language task into a formal problem that a classic solver can handle
+use_when: you need the flexibility of a language model with guaranteed-correct output
+avoid_when: ''
+related:
+- generate_and_test
+- strips_planning
+- formal_verification
+sources:
+  lectures:
+  - file: B551/L11
+    slides: 13,20-21,24,29
+  homework: []
+courses:
+- B551
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

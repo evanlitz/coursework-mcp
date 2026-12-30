@@ -1,0 +1,30 @@
+id: correlation_coefficient
+name: Correlation coefficient
+aliases:
+- standard correlation coefficient
+kind: metric
+category: data exploration
+solves:
+- quickly see which inputs move together with the target
+- check whether two columns rise and fall together
+use_when: screening for straight-line relationships
+avoid_when: 'relationships are curved or non-monotone: it can read zero'
+related:
+- feature_selection
+sources:
+  lectures:
+  - file: P556/L03
+    slides: '21'
+  homework:
+  - file: P556/hw1
+    problem: predicting happiness scores
+  - file: P556/hw2
+    problem: classifying rocks
+  - file: P556/hw2
+    problem: predicting the age of abalone
+courses:
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

@@ -1,0 +1,34 @@
+id: search_problem_formulation
+name: Search problem formulation (state space, actions, goal test)
+aliases:
+- state space
+- search problem
+kind: concept
+category: search
+solves:
+- turn a puzzle or routing task into states, moves and a 'done' check a program can explore
+- decide which details to keep in a state so the number of possible states doesn't explode
+- estimate how many configurations my problem really has before trying to solve it
+use_when: a task can be described as moving between configurations toward a goal
+avoid_when: 'only the final configuration matters, not the path: consider hill_climbing'
+related:
+- tree_search
+- breadth_first_search
+- a_star
+sources:
+  lectures:
+  - file: B551/L02
+    slides: 13-24,56
+  - file: B551/L04
+    slides: '8'
+  homework:
+  - file: B551/hw0
+    problem: placing garden gnomes that can't see each other
+  - file: B551/hw1
+    problem: US road trip planner
+courses:
+- B551
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

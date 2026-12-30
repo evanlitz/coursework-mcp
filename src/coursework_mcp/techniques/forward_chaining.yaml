@@ -1,0 +1,28 @@
+id: forward_chaining
+name: Forward chaining
+aliases: []
+kind: technique
+category: logic
+solves:
+- whenever new data arrives, fire every rule it triggers and collect all resulting conclusions
+- monitoring that should react automatically as facts come in
+- apply if-then rules with variables to specific facts
+use_when: rules are if-then (Horn) and you want all consequences of incoming data
+avoid_when: ''
+related:
+- backward_chaining
+- first_order_logic
+- resolution
+sources:
+  lectures:
+  - file: B551/L06
+    slides: 112,114-119,124-125
+  homework:
+  - file: B551/hw2
+    problem: answering questions about Camelot from facts and rules
+courses:
+- B551
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

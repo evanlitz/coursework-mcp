@@ -1,0 +1,27 @@
+id: radix_sort
+name: Radix sort
+aliases: []
+kind: technique
+category: sorting
+solves:
+- order fixed-length IDs, zip codes or words one character position at a time
+- sort many multi-digit numbers faster than comparing them pairwise
+use_when: keys have a fixed small number of digits or characters
+avoid_when: 'keys have many digits: running time grows with the number of digits'
+related:
+- counting_sort
+- stable_sorting
+- bucket_sort
+sources:
+  lectures:
+  - file: B505/L08
+    slides: 5-7
+  homework:
+  - file: B505/hw4
+    problem: radix sort on three-letter words
+courses:
+- B505
+coverage: taught
+evidence: assignment
+known: true
+status: reviewed

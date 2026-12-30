@@ -1,0 +1,26 @@
+id: randomized_quicksort
+name: Randomized quicksort
+aliases: []
+kind: technique
+category: sorting
+solves:
+- my fast sort slows to a crawl on input that is already in order
+- avoid lopsided splits by picking the dividing element at random
+use_when: input order is unknown or possibly adversarial
+avoid_when: ''
+related:
+- quicksort
+- randomized_algorithms
+sources:
+  lectures:
+  - file: B505/L07
+    slides: '19'
+  homework:
+  - file: B505/hw3
+    problem: how random pivots protect quicksort
+courses:
+- B505
+coverage: taught
+evidence: assignment
+known: true
+status: reviewed

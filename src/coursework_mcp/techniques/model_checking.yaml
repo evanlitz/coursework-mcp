@@ -1,0 +1,25 @@
+id: model_checking
+name: Model checking by enumeration
+aliases:
+- enumerate all the models
+kind: technique
+category: logic
+solves:
+- decide whether a conclusion must hold by trying every possible true/false assignment
+- find out if a statement is definitely true, definitely false, or still undetermined given what I know
+use_when: few variables, so enumerating all assignments is affordable
+avoid_when: 'many variables: it searches every possible assignment; logical_inference_rules focus the process'
+related:
+- propositional_logic
+- resolution
+sources:
+  lectures:
+  - file: B551/L06
+    slides: 56-57,63,65,113
+  homework: []
+courses:
+- B551
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

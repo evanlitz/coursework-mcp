@@ -1,0 +1,28 @@
+id: markov_chain
+name: Markov chain
+aliases:
+- Markov model
+kind: technique
+category: sequences
+solves:
+- predict tomorrow's state from today's alone, like sunny vs cloudy
+- estimate how often one state follows another by counting in historical data
+- imitate an author by picking each next word from what usually follows the current one
+- flag sentences whose word order is unlikely, like 'she the opened door'
+use_when: knowing where you are now is enough to predict what comes next
+avoid_when: 'the true state is hidden behind noisy observations: use hidden_markov_model'
+related:
+- hidden_markov_model
+- viterbi
+- large_language_model
+sources:
+  lectures:
+  - file: B551/L09
+    slides: 31-53,54
+  homework: []
+courses:
+- B551
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

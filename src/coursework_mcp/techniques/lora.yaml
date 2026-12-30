@@ -1,0 +1,30 @@
+id: lora
+name: LoRA (low-rank adaptation)
+aliases:
+- low-rank adaptation
+kind: technique
+category: llms
+solves:
+- customize a big model on one GPU without retraining all its weights
+- keep a tiny add-on file per customization instead of a full model copy
+use_when: adapting a large model with limited compute
+avoid_when: 'the goal is to add knowledge: in my tests it changed answer style but not accuracy and invented citations; use retrieval_augmented_generation'
+related:
+- pretraining_finetuning
+- quantization
+- open_weight_models
+sources:
+  lectures:
+  - file: P556/L15
+    slides: '14'
+  homework:
+  - file: P556/hw3
+    problem: fine-tuning a chatbot on lecture questions
+  - file: P556/hw3
+    problem: comparing a plain, retrieval and fine-tuned chatbot
+courses:
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

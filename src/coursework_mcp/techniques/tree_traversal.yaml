@@ -1,0 +1,27 @@
+id: tree_traversal
+name: Tree traversal (inorder, preorder, postorder)
+aliases:
+- inorder tree walk
+- preorder
+- postorder
+kind: technique
+category: data structures
+solves:
+- list everything stored in a search tree from smallest to largest
+- visit every node of a tree exactly once, handling a node before or after its children
+use_when: processing all nodes of a tree
+avoid_when: ''
+related:
+- binary_search_tree
+- depth_first_search
+sources:
+  lectures:
+  - file: B505/L10
+    slides: 5-6
+  homework: []
+courses:
+- B505
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

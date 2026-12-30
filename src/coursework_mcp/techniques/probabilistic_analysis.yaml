@@ -1,0 +1,30 @@
+id: probabilistic_analysis
+name: Probabilistic (expected-cost) analysis
+aliases:
+- average-case cost
+kind: concept
+category: probability
+solves:
+- estimate the typical cost when the worst case is rare but possible
+- how often will I replace my current best pick if candidates arrive in random order
+use_when: inputs can be assumed (or made) random and you care about typical cost
+avoid_when: 'you need a hard guarantee on every input: use worst-case analysis'
+related:
+- indicator_random_variables
+- randomized_algorithms
+- best_worst_average_case
+sources:
+  lectures:
+  - file: B505/L03
+    slides: 5-9
+  - file: B505/L02
+    slides: '32'
+  homework:
+  - file: B505/hw3
+    problem: the hat-check problem
+courses:
+- B505
+coverage: taught
+evidence: assignment
+known: true
+status: reviewed

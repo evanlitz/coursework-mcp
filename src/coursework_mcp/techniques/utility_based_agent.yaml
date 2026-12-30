@@ -1,0 +1,27 @@
+id: utility_based_agent
+name: Utility-based agent
+aliases: []
+kind: technique
+category: agents
+solves:
+- several outcomes all reach the goal but some are faster, cheaper or safer and I need to rank them
+- give every possible end state a score so the program can trade one thing off against another
+use_when: outcomes differ in degree of desirability, not just success or failure
+avoid_when: ''
+related:
+- goal_based_agent
+- expected_utility
+- rational_agent
+sources:
+  lectures:
+  - file: B551/L01
+    slides: '104'
+  - file: B551/L09
+    slides: '29'
+  homework: []
+courses:
+- B551
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

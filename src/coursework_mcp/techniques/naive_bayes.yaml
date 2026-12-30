@@ -1,0 +1,29 @@
+id: naive_bayes
+name: Naive Bayes classifier
+aliases: []
+kind: technique
+category: classification
+solves:
+- label emails as spam or not from the words they contain
+- learn a classifier from labeled examples instead of hand-writing filter rules
+- combine many weak clues into one probability, treating each clue as independent
+use_when: clues can be treated as independent once the category is known, and you have good training data
+avoid_when: 'features strongly depend on each other: consider bayesian_network'
+related:
+- bayes_rule
+- bag_of_words
+- conditional_independence
+- bayesian_network
+sources:
+  lectures:
+  - file: B551/L08
+    slides: 35-39,42-53
+  - file: B551/L09
+    slides: 4,20
+  homework: []
+courses:
+- B551
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

@@ -1,0 +1,25 @@
+id: randomized_search
+name: Randomized hyperparameter search
+aliases:
+- RandomizedSearchCV
+kind: technique
+category: model selection
+solves:
+- too many combinations of settings to try them all, so try a fixed number of random ones
+- some settings can take any value in a range, not just a short list
+use_when: many settings or wide ranges to explore on a fixed budget of trials
+avoid_when: 'you want to focus trials near settings that already work well: consider a tuner such as Keras Tuner'
+related:
+- grid_search
+- cross_validation
+sources:
+  lectures:
+  - file: P556/L17
+    slides: 19-21
+  homework: []
+courses:
+- P556
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

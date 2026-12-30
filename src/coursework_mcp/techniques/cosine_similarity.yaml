@@ -1,0 +1,26 @@
+id: cosine_similarity
+name: Cosine similarity
+aliases: []
+kind: metric
+category: similarity
+solves:
+- rank stored text chunks by how close their meaning is to a question
+- detect that two items say essentially the same thing in different words
+use_when: comparing vectors where direction matters more than length
+avoid_when: ''
+related:
+- embeddings
+- retrieval_augmented_generation
+sources:
+  lectures:
+  - file: P556/L15
+    slides: '19'
+  homework:
+  - file: P556/hw3
+    problem: chatbot that answers from lecture slides
+courses:
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

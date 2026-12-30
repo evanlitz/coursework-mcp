@@ -1,0 +1,30 @@
+id: bagging
+name: Bagging and pasting
+aliases:
+- bootstrap aggregating
+- pasting
+- BaggingClassifier
+kind: technique
+category: ensembles
+solves:
+- one model is jumpy and changes a lot when the training data changes slightly
+- train many copies on random resamples and average them to smooth predictions
+use_when: the base model has high variance (deep trees)
+avoid_when: ''
+related:
+- random_forest
+- bias_variance_tradeoff
+- voting_classifier
+sources:
+  lectures:
+  - file: P556/L11
+    slides: 7-10
+  homework:
+  - file: P556/hw2
+    problem: predicting the age of abalone
+courses:
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

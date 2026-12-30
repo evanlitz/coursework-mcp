@@ -1,0 +1,29 @@
+id: goal_based_agent
+name: Goal-based (planning) agent
+aliases:
+- planning agent
+kind: technique
+category: agents
+solves:
+- my bot reacts to the moment and walks into dead ends because it never thinks ahead
+- simulate 'what if I do this' before committing to an action
+- work out a whole sequence of moves to reach a target, then carry it out
+use_when: there is a clear goal and a model of what actions do
+avoid_when: 'goals alone can''t rank outcomes (speed, safety, cost tradeoffs): use utility_based_agent'
+related:
+- reflex_agent
+- utility_based_agent
+- search_problem_formulation
+sources:
+  lectures:
+  - file: B551/L01
+    slides: '103'
+  - file: B551/L02
+    slides: 10-12
+  homework: []
+courses:
+- B551
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

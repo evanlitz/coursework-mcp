@@ -1,0 +1,32 @@
+id: anytime_algorithm
+name: Anytime algorithm
+aliases:
+- anytime
+kind: technique
+category: search
+solves:
+- my program can be killed at a deadline and must always have some answer ready
+- print a quick rough answer first and keep replacing it with better ones while time remains
+- stop cleanly just before the time limit and keep the last fully computed result
+use_when: there is a hard time budget and better answers come with more computation
+avoid_when: ''
+related:
+- iterative_deepening
+- greedy_algorithm
+- hill_climbing
+- minimax
+sources:
+  lectures:
+  - file: B551/L05
+    slides: '34'
+  homework:
+  - file: B551/hw1
+    problem: playing the pirate board game Fleet
+  - file: B551/hw1
+    problem: putting students into teams
+courses:
+- B551
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

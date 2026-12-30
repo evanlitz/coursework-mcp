@@ -1,0 +1,32 @@
+id: categorical_encoding
+name: One-hot and ordinal encoding of categories
+aliases:
+- one-hot encoding
+- get_dummies
+kind: technique
+category: data preparation
+solves:
+- a column holds text labels like small/medium/large and the model only accepts numbers
+- turning categories into numbers makes the model think one option sits between two others
+- graded labels have a natural order I want to keep when converting them to numbers
+use_when: categorical inputs or labels; map to ordered integers only when the categories have a true ranking
+avoid_when: 'unordered categories mapped to 0,1,2: the model invents a false ordering'
+related:
+- feature_scaling
+- missing_value_imputation
+- correlation_coefficient
+sources:
+  lectures: []
+  homework:
+  - file: P556/hw1
+    problem: predicting diamond prices
+  - file: P556/hw2
+    problem: predicting the age of abalone
+  - file: P556/hw2
+    problem: classifying rocks
+courses:
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

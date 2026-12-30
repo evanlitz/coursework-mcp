@@ -1,0 +1,33 @@
+id: grid_search
+name: Grid search
+aliases:
+- GridSearchCV
+kind: technique
+category: model selection
+solves:
+- need to try every combination of a few settings and keep the best one
+- not sure what value of a knob like regularization strength or number of groups to use
+use_when: few hyperparameters with a handful of candidate values each
+avoid_when: 'too many combinations to try them all: use randomized_search'
+related:
+- cross_validation
+- randomized_search
+sources:
+  lectures:
+  - file: P556/L02
+    slides: '34'
+  - file: P556/L09
+    slides: '38'
+  - file: P556/L13
+    slides: '27'
+  - file: P556/L17
+    slides: 19-20
+  homework:
+  - file: P556/hw2
+    problem: classifying rocks
+courses:
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

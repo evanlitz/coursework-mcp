@@ -1,0 +1,23 @@
+id: dbscan
+name: DBSCAN
+aliases: []
+kind: technique
+category: clustering
+solves:
+- groups have odd, non-round shapes like two interleaved crescents
+- find groups as dense regions separated by sparse gaps
+use_when: groups are dense and separated by low-density gaps
+avoid_when: clusters are sparse or not well separated by low-density gaps
+related:
+- k_means
+sources:
+  lectures:
+  - file: P556/L13
+    slides: '28'
+  homework: []
+courses:
+- P556
+coverage: mentioned
+evidence: lecture
+known: false
+status: reviewed

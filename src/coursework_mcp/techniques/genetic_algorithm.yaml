@@ -1,0 +1,28 @@
+id: genetic_algorithm
+name: Genetic algorithm
+aliases:
+- GA
+- simulated evolution
+kind: technique
+category: optimization
+solves:
+- evolve a population of candidate designs by mixing and tweaking the best ones
+- tune a recipe or a set of settings when I can score results but can't write down how to improve them
+- my candidate pool keeps converging to the same mediocre solution and loses variety
+- candidates scoring zero never get picked, so selection needs ranks or a bonus for being different
+use_when: the search space is hard to characterize but candidates can be scored and combined
+avoid_when: 'settling for a merely good answer is the main worry: simulated_annealing is less prone to it'
+related:
+- simulated_annealing
+- hill_climbing
+sources:
+  lectures:
+  - file: B551/L04
+    slides: 35-58,63-69,47-48,59-65
+  homework: []
+courses:
+- B551
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

@@ -1,0 +1,24 @@
+id: quantization
+name: Quantization
+aliases: []
+kind: technique
+category: llms
+solves:
+- the model doesn't fit in my laptop's or small device's memory
+- store each weight with fewer bits to cut memory by up to four times
+use_when: deploying on limited hardware
+avoid_when: every bit of accuracy matters
+related:
+- knowledge_distillation
+- open_weight_models
+sources:
+  lectures:
+  - file: P556/L15
+    slides: 13,17
+  homework: []
+courses:
+- P556
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

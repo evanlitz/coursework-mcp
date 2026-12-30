@@ -1,0 +1,30 @@
+id: generate_and_test
+name: Generate and test
+aliases:
+- generate-and-test
+kind: technique
+category: search
+solves:
+- propose candidate answers cheaply and keep only the ones a checker accepts
+- a fast but unreliable guesser paired with a slow but reliable verifier
+use_when: checking a candidate is much easier than producing a correct one
+avoid_when: ''
+related:
+- speculative_decoding
+- neuro_symbolic_planning
+- tree_search
+sources:
+  lectures:
+  - file: B551/L02
+    slides: '14'
+  - file: B551/L11
+    slides: 16,20-21,29
+  homework:
+  - file: B551/hw3
+    problem: getting an LLM to play Notakto
+courses:
+- B551
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

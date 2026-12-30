@@ -1,0 +1,28 @@
+id: optimal_substructure
+name: Optimal substructure
+aliases: []
+kind: concept
+category: design paradigms
+solves:
+- check whether the best answer to the whole problem can be built from best answers to its parts
+- decide if a problem can be broken down and solved piece by piece at all
+use_when: deciding between dynamic programming, greedy, or brute force
+avoid_when: ''
+related:
+- dynamic_programming
+- greedy_algorithm
+sources:
+  lectures:
+  - file: B505/L05
+    slides: '8'
+  - file: B505/L06
+    slides: 6,11,20,22
+  - file: B505/L13
+    slides: '2'
+  homework: []
+courses:
+- B505
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

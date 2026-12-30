@@ -1,0 +1,36 @@
+id: precision_recall
+name: Precision, recall and F1 score
+aliases:
+- sensitivity
+- true positive rate
+- precision
+- recall
+- F1 score
+- F score
+- harmonic mean of precision and recall
+kind: metric
+category: classification metrics
+solves:
+- of the items I flagged, how many were actually right
+- of all the real cases, how many did I catch
+- pick the score cutoff depending on whether false alarms or missed cases hurt more
+- need one number that is only high when I both catch most cases and rarely raise false alarms
+use_when: the positive class is rare or the two kinds of mistakes cost differently
+avoid_when: ''
+related:
+- confusion_matrix
+sources:
+  lectures:
+  - file: P556/L04
+    slides: 10,12-19
+  - file: P556/L07
+    slides: 4-5
+  homework:
+  - file: P556/hw2
+    problem: classifying rocks
+courses:
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

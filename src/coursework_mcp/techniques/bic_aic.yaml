@@ -1,0 +1,29 @@
+id: bic_aic
+name: BIC and AIC (information criteria)
+aliases:
+- Bayesian information criterion
+- Akaike information criterion
+kind: metric
+category: model selection
+solves:
+- pick how many groups to use when they are not round or equally sized
+- reward a good fit but penalize models with too many parameters
+use_when: choosing among probabilistic models of different complexity
+avoid_when: 'very little data: the fits get unstable and the lowest score can come from overfitting tiny groups'
+related:
+- gaussian_mixture_model
+- silhouette_score
+- maximum_likelihood_estimation
+sources:
+  lectures:
+  - file: P556/L14
+    slides: 23-24
+  homework:
+  - file: P556/hw3
+    problem: clustering images of objects
+courses:
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

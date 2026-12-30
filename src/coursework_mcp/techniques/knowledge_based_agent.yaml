@@ -1,0 +1,29 @@
+id: knowledge_based_agent
+name: Knowledge-based agent
+aliases: []
+kind: technique
+category: logic
+solves:
+- my program can't just plan a route because it only learns about the world as it explores
+- store facts and rules separately from the code that draws conclusions from them
+- the app gives an obviously silly answer because it lacks basic background knowledge
+use_when: decisions require drawing conclusions from explicit facts and rules
+avoid_when: 'the right conditions and effects are too hard to write by hand: consider learning methods'
+related:
+- propositional_logic
+- first_order_logic
+- model_checking
+- forward_chaining
+sources:
+  lectures:
+  - file: B551/L06
+    slides: 1-2,4-18,31-42,111
+  homework:
+  - file: B551/hw2
+    problem: answering questions about Camelot from facts and rules
+courses:
+- B551
+coverage: taught
+evidence: assignment
+known: true
+status: reviewed

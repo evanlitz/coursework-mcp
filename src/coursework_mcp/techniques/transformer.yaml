@@ -1,0 +1,31 @@
+id: transformer
+name: Transformer architecture
+aliases:
+- Transformer
+kind: technique
+category: nlp
+solves:
+- process a whole sentence in parallel instead of one word at a time
+- let every word look at every other word at once so training runs in parallel
+- build a strong model for translation or text generation
+- the model treats 'Ann paid Bob' and 'Bob paid Ann' the same because it ignores order
+use_when: language and other sequence tasks with lots of data
+avoid_when: 'very long sequences: doubling the length makes attention about four times as expensive'
+related:
+- self_attention
+- large_language_model
+- recurrent_neural_network
+sources:
+  lectures:
+  - file: P556/L18
+    slides: 2-3,5-7,15-16,18-22
+  - file: B551/L11
+    slides: 4-5,9,12
+  homework: []
+courses:
+- B551
+- P556
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

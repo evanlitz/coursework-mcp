@@ -1,0 +1,28 @@
+id: reflex_agent
+name: Simple reflex agent
+aliases: []
+kind: technique
+category: agents
+solves:
+- choose each action only from what the sensors show right now, using fixed if-this-then-that rules
+- a giant lookup table of every situation would be far too big to build
+use_when: the current sensor reading alone is enough to pick the action
+avoid_when: 'the rules need a remembered state of the world: use model_based_reflex_agent; consequences matter: use goal_based_agent'
+related:
+- model_based_reflex_agent
+- goal_based_agent
+- utility_based_agent
+- reactive_planning
+sources:
+  lectures:
+  - file: B551/L01
+    slides: 95-103
+  - file: B551/L02
+    slides: 6-9
+  homework: []
+courses:
+- B551
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

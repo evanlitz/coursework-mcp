@@ -1,0 +1,28 @@
+id: monte_carlo_tree_search
+name: Monte Carlo tree search
+aliases:
+- MCTS
+kind: technique
+category: games
+solves:
+- there are too many moves per turn to look ahead more than a couple of steps
+- I can't write a good scoring rule for positions, but I can simulate whole games to the end
+use_when: huge branching factor and no reliable position evaluation
+avoid_when: ''
+related:
+- alpha_beta_pruning
+- minimax
+- evaluation_function
+sources:
+  lectures:
+  - file: B551/L05
+    slides: '40'
+  - file: B551/L11
+    slides: '14'
+  homework: []
+courses:
+- B551
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

@@ -1,0 +1,25 @@
+id: bidirectional_search
+name: Bidirectional search
+aliases:
+- bi-directional heuristic search
+kind: technique
+category: search
+solves:
+- search from both the start and the destination and stop where the two meet
+- searching only from the start explores too much, and I have a goal state to search back from
+use_when: you can search from both the start and the goal; the time saved may be less than hoped
+avoid_when: ''
+related:
+- breadth_first_search
+- a_star
+sources:
+  lectures:
+  - file: B551/L03
+    slides: '46'
+  homework: []
+courses:
+- B551
+coverage: mentioned
+evidence: lecture
+known: false
+status: reviewed

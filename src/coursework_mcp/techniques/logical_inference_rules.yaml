@@ -1,0 +1,28 @@
+id: logical_inference_rules
+name: Sound inference rules and proofs
+aliases:
+- sound inference
+- soundness
+kind: technique
+category: logic
+solves:
+- derive new facts step by step from known facts so every conclusion is guaranteed correct
+- show a chain of reasoning a person can check line by line
+- make sure my reasoning engine never concludes something false from true inputs
+use_when: you need conclusions that are guaranteed and explainable
+avoid_when: ''
+related:
+- resolution
+- forward_chaining
+- propositional_logic
+sources:
+  lectures:
+  - file: B551/L06
+    slides: 38-39,66-72,78-80,82
+  homework: []
+courses:
+- B551
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

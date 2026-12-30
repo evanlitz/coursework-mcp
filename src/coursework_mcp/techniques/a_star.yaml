@@ -1,0 +1,32 @@
+id: a_star
+name: A* search
+aliases:
+- A*
+- A star
+kind: technique
+category: search
+solves:
+- find the cheapest route to a target while exploring far fewer options than trying everything
+- pathfinding for game characters or robots on a map
+- combine cost already spent with an estimate of cost remaining to decide what to expand
+- a good-enough route found quickly beats the perfect route found slowly
+use_when: you can estimate remaining cost without overestimating it
+avoid_when: 'memory runs out on large spaces: consider beam_search if you can accept missing the best answer or any answer'
+related:
+- dijkstra
+- greedy_best_first_search
+- admissible_heuristic
+- graph_search
+sources:
+  lectures:
+  - file: B551/L03
+    slides: 14-17,21-24,40-43,44,45
+  homework:
+  - file: B551/hw1
+    problem: US road trip planner
+courses:
+- B551
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

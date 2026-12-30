@@ -1,0 +1,35 @@
+id: sorting_algorithm_selection
+name: Choosing a sorting algorithm
+aliases:
+- properties of sorting algorithms
+kind: concept
+category: sorting
+solves:
+- which way of ordering my records fits best given how many there are and how ordered they already are
+- the ordering step is fine on small data but crawls on ten million items
+- memory is tight, or equal records must keep their original order after ordering
+use_when: picking among comparison and non-comparison sorts by input size, presortedness, memory and stability needs
+avoid_when: ''
+related:
+- insertion_sort
+- merge_sort
+- quicksort
+- heapsort
+- counting_sort
+- stable_sorting
+- in_place_sorting
+sources:
+  lectures:
+  - file: B505/L01
+    slides: 4-6
+  - file: B505/L07
+    slides: 1-4
+  homework:
+  - file: B505/hw4
+    problem: comparison table of sorting algorithms
+courses:
+- B505
+coverage: taught
+evidence: assignment
+known: true
+status: reviewed

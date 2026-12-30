@@ -1,0 +1,45 @@
+id: depth_first_search
+name: Depth-first search
+aliases:
+- DFS
+kind: technique
+category: graphs
+solves:
+- follow one path as deep as possible before backing up, visiting every node
+- explore one path all the way down before backing up, using very little memory
+- detect loops in a set of dependencies by spotting edges that point back to an ancestor
+- walk every reachable option in a maze or tree with a simple stack
+use_when: you need full exploration, discovery/finish times, or edge classification
+avoid_when: 'you need fewest-hop paths: use breadth_first_search'
+related:
+- breadth_first_search
+- topological_sort
+- strongly_connected_components
+- tree_traversal
+- dfs_edge_classification
+- iterative_deepening
+- tree_search
+sources:
+  lectures:
+  - file: B505/L11
+    slides: 19-23
+  - file: B551/L02
+    slides: 36-41,45
+  homework:
+  - file: B505/hw5
+    problem: writing depth-first search
+  - file: B505/hw5
+    problem: finding strongly connected components
+  - file: B505/hw5
+    problem: telling graph edges apart by visit times
+  - file: B551/hw0
+    problem: balancing services across two servers
+  - file: B551/hw0
+    problem: placing garden gnomes that can't see each other
+courses:
+- B505
+- B551
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

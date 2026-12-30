@@ -1,0 +1,27 @@
+id: rational_agent
+name: Rational agent
+aliases:
+- rationality
+kind: concept
+category: agents
+solves:
+- decide what 'doing the right thing' means for my bot before I write any decision logic
+- my system needs to pick the action expected to score best given what it has seen so far
+- the goal I gave the program is being met in a way that technically wins but is not what I wanted
+use_when: framing any automated decision-maker in terms of a measurable performance goal
+avoid_when: ''
+related:
+- peas_task_specification
+- utility_based_agent
+- environment_types
+sources:
+  lectures:
+  - file: B551/L01
+    slides: 26-28,79-81,88-89
+  homework: []
+courses:
+- B551
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

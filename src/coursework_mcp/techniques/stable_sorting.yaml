@@ -1,0 +1,34 @@
+id: stable_sorting
+name: Stable sorting
+aliases:
+- stability
+kind: concept
+category: sorting
+solves:
+- records with equal keys get shuffled out of their original order after I sort
+- sort by a second field without losing the order from an earlier sort
+use_when: ties must keep input order, or sorting in multiple passes
+avoid_when: ''
+related:
+- merge_sort
+- insertion_sort
+- counting_sort
+- radix_sort
+- selection_sort
+sources:
+  lectures:
+  - file: B505/L07
+    slides: 4,7,9-11
+  - file: B505/L08
+    slides: 2,5
+  homework:
+  - file: B505/hw4
+    problem: comparison table of sorting algorithms
+  - file: B505/hw4
+    problem: radix sort on three-letter words
+courses:
+- B505
+coverage: taught
+evidence: assignment
+known: true
+status: reviewed

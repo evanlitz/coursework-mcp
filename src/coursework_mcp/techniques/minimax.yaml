@@ -1,0 +1,29 @@
+id: minimax
+name: Minimax
+aliases:
+- minimax search
+kind: technique
+category: games
+solves:
+- pick a move in a two-player game assuming the opponent always answers with their best reply
+- guarantee the best worst-case outcome against an adversary
+- build a bot for tic-tac-toe or checkers
+use_when: two players, turns, perfect information, one side's gain is the other's loss
+avoid_when: 'the tree is too big to search fully: add alpha_beta_pruning and an evaluation_function'
+related:
+- alpha_beta_pruning
+- expectiminimax
+- evaluation_function
+sources:
+  lectures:
+  - file: B551/L05
+    slides: 1-4,5-21
+  homework:
+  - file: B551/hw1
+    problem: playing the pirate board game Fleet
+courses:
+- B551
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

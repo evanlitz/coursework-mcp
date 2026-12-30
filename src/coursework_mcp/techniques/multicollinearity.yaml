@@ -1,0 +1,29 @@
+id: multicollinearity
+name: Multicollinearity (redundant correlated features)
+aliases: []
+kind: concept
+category: data exploration
+solves:
+- several inputs measure basically the same thing and the fitted weights look nonsensical
+- a feature that clearly raises the price gets a negative weight in my linear model
+- individual weights are unstable because the model can shift them between near-duplicate columns
+use_when: interpreting linear model weights or deciding whether to regularize or compress features
+avoid_when: ''
+related:
+- correlation_coefficient
+- ridge_regression
+- pca
+- feature_importance
+sources:
+  lectures: []
+  homework:
+  - file: P556/hw1
+    problem: predicting diamond prices
+  - file: P556/hw2
+    problem: predicting the age of abalone
+courses:
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

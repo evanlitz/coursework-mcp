@@ -1,0 +1,25 @@
+id: statistical_significance
+name: Statistical significance (p-value of a correlation)
+aliases:
+- p-value
+kind: metric
+category: evaluation
+solves:
+- is this relationship real or could it just be chance with this many samples
+- with hundreds of rows even a weak link looks real, so how strong is it actually
+- check whether my model's confidence tracks how hard people find each case
+use_when: reporting whether a measured correlation could be due to chance
+avoid_when: 'large samples: also judge the size of the effect, not just the p-value'
+related:
+- correlation_coefficient
+sources:
+  lectures: []
+  homework:
+  - file: P556/hw2
+    problem: comparing rock classifiers with people
+courses:
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

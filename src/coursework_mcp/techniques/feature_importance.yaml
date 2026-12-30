@@ -1,0 +1,29 @@
+id: feature_importance
+name: Feature importance from tree ensembles
+aliases:
+- feature_importances_
+kind: metric
+category: interpretability
+solves:
+- which input columns does the model actually rely on
+- find the pixels or fields that matter before trimming inputs
+use_when: you trained a tree ensemble and want a ranking of inputs
+avoid_when: ''
+related:
+- random_forest
+- feature_selection
+sources:
+  lectures:
+  - file: P556/L11
+    slides: 13-14
+  homework:
+  - file: P556/hw2
+    problem: classifying rocks
+  - file: P556/hw2
+    problem: predicting the age of abalone
+courses:
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

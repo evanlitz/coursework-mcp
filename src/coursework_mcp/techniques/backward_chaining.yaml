@@ -1,0 +1,27 @@
+id: backward_chaining
+name: Backward chaining
+aliases: []
+kind: technique
+category: logic
+solves:
+- answer one specific question by working back from it to the facts that would support it
+- only look at rules relevant to the query instead of deriving everything
+use_when: answering targeted queries against if-then rules
+avoid_when: 'rules are not all simple if-then (Horn clauses): completeness is only stated for those; use resolution'
+related:
+- forward_chaining
+- resolution
+- first_order_logic
+sources:
+  lectures:
+  - file: B551/L06
+    slides: 117,120-125,116,128
+  homework:
+  - file: B551/hw2
+    problem: answering questions about Camelot from facts and rules
+courses:
+- B551
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

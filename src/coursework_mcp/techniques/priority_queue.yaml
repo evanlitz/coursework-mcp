@@ -1,0 +1,38 @@
+id: priority_queue
+name: Priority queue
+aliases:
+- max-priority queue
+- min-priority queue
+kind: technique
+category: data structures
+solves:
+- schedule jobs on a shared server so the most urgent one always runs next
+- keep a to-do list where items get bumped up in importance and the top item is served first
+- repeatedly pull out the cheapest pending option while new options keep arriving
+use_when: you need insert, extract-top and change-key operations in logarithmic time
+avoid_when: ''
+related:
+- binary_heap
+- dijkstra
+- prim
+- huffman_coding
+- bucket_priority_queue
+sources:
+  lectures:
+  - file: B505/L07
+    slides: 31-35
+  - file: B505/L06
+    slides: 18,21
+  - file: B505/L12
+    slides: 17,20
+  - file: B505/L13
+    slides: 16,18
+  homework:
+  - file: B505/hw6
+    problem: speeding up Prim's when edge weights are small integers
+courses:
+- B505
+coverage: taught
+evidence: assignment
+known: true
+status: reviewed

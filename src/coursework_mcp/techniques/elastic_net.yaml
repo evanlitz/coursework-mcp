@@ -1,0 +1,28 @@
+id: elastic_net
+name: Elastic net
+aliases: []
+kind: technique
+category: regularization
+solves:
+- want some inputs dropped but sparse fitting behaves erratically with correlated columns
+- more input columns than training rows and still need a stable fit
+use_when: many correlated features or features outnumber instances
+avoid_when: 'you expect most features to be useful: ridge_regression is the usual default'
+related:
+- ridge_regression
+- lasso_regression
+sources:
+  lectures:
+  - file: P556/L06
+    slides: 25-26
+  homework:
+  - file: P556/hw1
+    problem: predicting happiness scores
+  - file: P556/hw1
+    problem: predicting diamond prices
+courses:
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

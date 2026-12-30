@@ -1,0 +1,24 @@
+id: wide_and_deep
+name: Wide & deep networks with multiple inputs/outputs
+aliases: []
+kind: technique
+category: neural networks
+solves:
+- some inputs predict the answer almost directly while others need several layers to be useful
+- feed different subsets of inputs through different paths
+- one model needs to output two things, like where an object is and what it is
+use_when: non-sequential architectures, several inputs or outputs
+avoid_when: a plain stack of layers is enough
+related:
+- multilayer_perceptron
+sources:
+  lectures:
+  - file: P556/L17
+    slides: 10-17
+  homework: []
+courses:
+- P556
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

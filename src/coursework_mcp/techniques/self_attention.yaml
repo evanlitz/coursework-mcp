@@ -1,0 +1,32 @@
+id: self_attention
+name: Self-attention
+aliases:
+- attention
+- scaled dot-product attention
+kind: technique
+category: neural networks
+solves:
+- each word needs to pull in information from whichever other words are relevant to it
+- figure out which earlier word a pronoun like 'it' refers to
+- a soft lookup that returns a weighted blend of values by similarity instead of one exact match
+- let every position in a sequence pull in information from the most relevant other positions
+use_when: items in a sequence need context from arbitrary positions
+avoid_when: 'very long inputs where cost grows with the square of length: consider state_space_models'
+related:
+- transformer
+- recurrent_neural_network
+- state_space_models
+sources:
+  lectures:
+  - file: B551/L11
+    slides: 4,6-8
+  - file: P556/L18
+    slides: 3-4,8-17,28
+  homework: []
+courses:
+- B551
+- P556
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

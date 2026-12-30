@@ -1,0 +1,27 @@
+id: means_ends_analysis
+name: Means-ends analysis
+aliases:
+- MEA
+kind: technique
+category: planning
+solves:
+- list what's different between where I am and where I want to be, and pick an action that fixes the biggest difference
+- pick which tool or operation to apply based on the kind of gap it closes
+use_when: each gap between where you are and the goal points to an action that closes it
+avoid_when: 'fixing one difference undoes another: see partial_order_planning'
+related:
+- strips_planning
+- partial_order_planning
+sources:
+  lectures:
+  - file: B551/L07
+    slides: 10-20
+  homework:
+  - file: B551/hw2
+    problem: robot planning with a key and locked doors
+courses:
+- B551
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

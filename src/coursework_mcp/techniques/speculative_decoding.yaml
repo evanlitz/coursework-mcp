@@ -1,0 +1,24 @@
+id: speculative_decoding
+name: Speculative decoding
+aliases: []
+kind: technique
+category: generative ai
+solves:
+- text generation is slow because every token needs a full pass through a big model
+- let a small fast model draft several tokens and have the big model check them in one pass
+use_when: inference latency matters and output must match the large model exactly
+avoid_when: ''
+related:
+- generate_and_test
+- large_language_model
+sources:
+  lectures:
+  - file: B551/L11
+    slides: '16'
+  homework: []
+courses:
+- B551
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

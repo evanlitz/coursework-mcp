@@ -1,0 +1,28 @@
+id: t_sne
+name: t-SNE
+aliases:
+- t-Distributed Stochastic Neighbor Embedding
+kind: technique
+category: dimensionality reduction
+solves:
+- make a 2D picture where similar items sit together and different ones are pushed apart
+- visually inspect whether my high-dimensional data forms natural groups
+use_when: visualizing high-dimensional data
+avoid_when: ''
+related:
+- pca
+sources:
+  lectures:
+  - file: P556/L12
+    slides: 38-39
+  - file: P556/L02
+    slides: 10-13
+  homework:
+  - file: P556/hw3
+    problem: plotting images of objects in two dimensions
+courses:
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

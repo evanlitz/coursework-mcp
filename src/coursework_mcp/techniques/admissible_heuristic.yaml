@@ -1,0 +1,29 @@
+id: admissible_heuristic
+name: Admissible heuristic
+aliases: []
+kind: concept
+category: search
+solves:
+- my distance-to-goal guess sometimes overshoots and the search returns a worse route
+- make sure an estimate never claims something is farther than it really is
+- give my puzzle solver a cheap guess of how many moves are left
+- with a visited set my pathfinder locks in a worse route to a node it reaches again later
+use_when: you need the search to still return the optimal answer
+avoid_when: 'a slightly-off answer is fine: weighting the heuristic more heavily pushes a_star toward the goal but can miss the best path'
+related:
+- a_star
+- relaxed_problem_heuristic
+- graph_search
+sources:
+  lectures:
+  - file: B551/L03
+    slides: 5,18-20,42,37-42,44
+  homework:
+  - file: B551/hw1
+    problem: US road trip planner
+courses:
+- B551
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

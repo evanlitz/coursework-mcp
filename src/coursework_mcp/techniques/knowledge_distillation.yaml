@@ -1,0 +1,27 @@
+id: knowledge_distillation
+name: Knowledge distillation
+aliases:
+- distillation
+kind: technique
+category: llms
+solves:
+- the big model is accurate but too slow and expensive to serve
+- train a much smaller model to imitate a large one's outputs
+- speed up an image generator by cutting the number of steps
+use_when: a strong large model exists and you need a cheap one
+avoid_when: ''
+related:
+- quantization
+- lora
+- cross_entropy
+sources:
+  lectures:
+  - file: P556/L15
+    slides: '12'
+  homework: []
+courses:
+- P556
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

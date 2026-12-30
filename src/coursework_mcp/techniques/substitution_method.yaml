@@ -1,0 +1,29 @@
+id: substitution_method
+name: Substitution method for recurrences
+aliases:
+- guess and verify
+kind: technique
+category: analysis
+solves:
+- I have a hunch about how fast my recursive function grows and need to prove it holds for every input size
+- the shortcut formula for recursive costs doesn't fit, so guess a bound and check it step by step
+use_when: you can guess the bound (often from a recursion tree or the master method) and want a rigorous proof
+avoid_when: 'you have no guess for the answer yet: master_theorem can supply one if the recurrence has the form aT(n/b) + f(n)'
+related:
+- recurrence_relations
+- master_theorem
+- recursion_tree_method
+- proof_by_induction
+sources:
+  lectures: []
+  homework:
+  - file: B505/hw2
+    problem: proving a recurrence is linear
+  - file: B505/hw3
+    problem: solving recurrences by guessing, then checking
+courses:
+- B505
+coverage: taught
+evidence: assignment
+known: true
+status: reviewed

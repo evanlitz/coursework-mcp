@@ -1,0 +1,26 @@
+id: online_learning
+name: Online (incremental) learning
+aliases: []
+kind: concept
+category: learning paradigms
+solves:
+- new data keeps streaming in and retraining from scratch every time is too slow
+- the dataset is too big to fit in memory at once
+- the model should keep adapting after it is deployed
+use_when: data arrives continuously or does not fit in memory
+avoid_when: ''
+related:
+- stochastic_gradient_descent
+sources:
+  lectures:
+  - file: P556/L02
+    slides: 17-18
+  - file: P556/L05
+    slides: '36'
+  homework: []
+courses:
+- P556
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

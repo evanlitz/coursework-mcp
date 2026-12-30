@@ -1,0 +1,29 @@
+id: partial_order_planning
+name: Partial-order planning
+aliases:
+- POP
+- non-linear planning
+- plan-space planning
+kind: technique
+category: planning
+solves:
+- only fix the order of steps that really must happen in sequence and leave the rest flexible
+- achieving one goal undoes another goal I already reached
+- two steps conflict and I need to add ordering constraints to keep one from breaking the other
+use_when: goals interact or many step orders are equally valid
+avoid_when: 'the world changes unpredictably during execution: use reactive_planning'
+related:
+- strips_planning
+- htn_planning
+- means_ends_analysis
+sources:
+  lectures:
+  - file: B551/L07
+    slides: 46-69,109-110
+  homework: []
+courses:
+- B551
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

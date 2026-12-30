@@ -1,0 +1,28 @@
+id: timsort
+name: Timsort
+aliases:
+- Python's built-in sort
+kind: technique
+category: sorting
+solves:
+- understand why the language's built-in ordering call is so fast on data that is already partly in order
+- real-world records come in long already-ordered stretches and I want the ordering step to exploit that
+- need a reliable general-purpose ordering that keeps ties in their original order
+use_when: general-purpose sorting of real data with natural runs; it is what list.sort()/sorted() use
+avoid_when: ''
+related:
+- merge_sort
+- insertion_sort
+- stable_sorting
+- sorting_algorithm_selection
+sources:
+  lectures: []
+  homework:
+  - file: B505/hw4
+    problem: how Python's built-in sort works
+courses:
+- B505
+coverage: taught
+evidence: assignment
+known: true
+status: reviewed

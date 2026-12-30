@@ -1,0 +1,25 @@
+id: division_hashing
+name: Hashing by division
+aliases:
+- division method
+kind: technique
+category: data structures
+solves:
+- turn an integer key into a slot number with a single remainder operation
+- keys like 10, 20, 30 all pile into the same slot
+use_when: integer keys and a prime table size
+avoid_when: table size is not prime or shares factors with key patterns
+related:
+- hash_table
+- multiplication_hashing
+sources:
+  lectures:
+  - file: B505/L09
+    slides: 5,10
+  homework: []
+courses:
+- B505
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

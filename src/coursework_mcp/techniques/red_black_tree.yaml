@@ -1,0 +1,26 @@
+id: red_black_tree
+name: Red-black tree
+aliases: []
+kind: technique
+category: data structures
+solves:
+- my search tree degenerated into a long chain and lookups became linear
+- guarantee logarithmic insert, delete and lookup even in the worst case
+use_when: ordered keys with worst-case logarithmic guarantees
+avoid_when: ''
+related:
+- binary_search_tree
+- tree_rotation
+sources:
+  lectures:
+  - file: B505/L10
+    slides: 24-26,30-35
+  homework:
+  - file: B505/hw5
+    problem: building a red-black tree by hand
+courses:
+- B505
+coverage: taught
+evidence: assignment
+known: true
+status: reviewed

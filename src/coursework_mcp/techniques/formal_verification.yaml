@@ -1,0 +1,26 @@
+id: formal_verification
+name: Proof engineering / formal verification
+aliases:
+- proof engineering
+- proof automation
+kind: technique
+category: logic
+solves:
+- use code or answers from an AI only after a checker has proved them right
+- machine-check that a compiler or program really does what it claims
+use_when: correctness must be guaranteed, not just tested
+avoid_when: ''
+related:
+- logical_inference_rules
+- neuro_symbolic_planning
+sources:
+  lectures:
+  - file: B551/L06
+    slides: 131-133
+  homework: []
+courses:
+- B551
+coverage: mentioned
+evidence: lecture
+known: false
+status: reviewed

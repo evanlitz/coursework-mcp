@@ -1,0 +1,32 @@
+id: missing_value_imputation
+name: Handling missing values
+aliases:
+- imputation
+kind: technique
+category: data preparation
+solves:
+- some rows are missing a field, like customers who never gave their age
+- deciding whether to drop incomplete rows, drop the column, or fill in a typical value
+- a few records have obviously broken values that skew everything
+use_when: a modest fraction of values are missing
+avoid_when: ''
+related:
+- feature_scaling
+- anomaly_detection
+sources:
+  lectures:
+  - file: P556/L02
+    slides: '29'
+  homework:
+  - file: P556/hw1
+    problem: predicting happiness scores
+  - file: P556/hw1
+    problem: predicting diamond prices
+  - file: P556/hw2
+    problem: predicting the age of abalone
+courses:
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

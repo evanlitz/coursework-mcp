@@ -1,0 +1,27 @@
+id: roc_auc
+name: ROC curve and AUC
+aliases:
+- ROC AUC
+- receiver operating characteristic
+kind: metric
+category: classification metrics
+solves:
+- compare two classifiers across every possible cutoff, not just one
+- how often does the model rank a real case above a non-case
+- see the trade-off between catching cases and false alarms on one chart
+use_when: comparing yes/no classifiers that output scores
+avoid_when: ''
+related:
+- precision_recall
+- confusion_matrix
+sources:
+  lectures:
+  - file: P556/L04
+    slides: 20-22
+  homework: []
+courses:
+- P556
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

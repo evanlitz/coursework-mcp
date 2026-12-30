@@ -1,0 +1,29 @@
+id: probability_rules
+name: Basic probability rules
+aliases:
+- addition rule
+- chain rule
+kind: concept
+category: probability
+solves:
+- chance that at least one of several things happens without double counting the overlap
+- easier to compute the chance of 'none' and subtract from one
+- combine the chance of several events happening together or one given another
+use_when: any time you combine uncertain events
+avoid_when: ''
+related:
+- bayes_rule
+- conditional_independence
+sources:
+  lectures:
+  - file: B551/L08
+    slides: 1-3,6-17,20-21
+  - file: B551/L11
+    slides: '14'
+  homework: []
+courses:
+- B551
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

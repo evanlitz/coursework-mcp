@@ -1,0 +1,24 @@
+id: agglomerative_clustering
+name: Agglomerative (hierarchical) clustering
+aliases: []
+kind: technique
+category: clustering
+solves:
+- start with every item alone and keep joining the closest groups
+- want to see how small groups fit inside bigger ones instead of one flat grouping
+use_when: ''
+avoid_when: ''
+related:
+- k_means
+- dbscan
+sources:
+  lectures:
+  - file: P556/L13
+    slides: '28'
+  homework: []
+courses:
+- P556
+coverage: mentioned
+evidence: lecture
+known: false
+status: reviewed

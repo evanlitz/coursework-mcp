@@ -1,0 +1,29 @@
+id: matrix_chain_multiplication
+name: Matrix-chain multiplication ordering
+aliases:
+- matrix-chain multiplication
+- optimal parenthesization
+kind: technique
+category: dynamic programming
+solves:
+- multiplying a series of matrices is slow and the grouping order changes the amount of work hugely
+- choose where to split a sequence into two parts, again and again, to minimize total cost
+use_when: a chain of operations is associative but the cost depends on grouping
+avoid_when: ''
+related:
+- dynamic_programming
+- bottom_up_tabulation
+- dp_solution_reconstruction
+sources:
+  lectures:
+  - file: B505/L05
+    slides: 1-6,8-13,15
+  homework:
+  - file: B505/hw3
+    problem: cheapest order to multiply six matrices
+courses:
+- B505
+coverage: taught
+evidence: assignment
+known: true
+status: reviewed

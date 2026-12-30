@@ -1,0 +1,27 @@
+id: laplace_smoothing
+name: Add-one smoothing
+aliases:
+- add-one smoothing
+kind: technique
+category: probability
+solves:
+- a combination never seen in training gets zero chance and wipes out the whole score
+- counts from a small sample make rare categories look impossible
+- give unseen events a small nonzero chance so the model still works on new inputs
+use_when: estimating probabilities from counts where some combinations never occur in training
+avoid_when: ''
+related:
+- log_probabilities
+- unknown_word_handling
+- hidden_markov_model
+sources:
+  lectures: []
+  homework:
+  - file: B551/hw3
+    problem: tagging words with their part of speech
+courses:
+- B551
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

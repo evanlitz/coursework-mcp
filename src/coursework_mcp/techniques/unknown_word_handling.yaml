@@ -1,0 +1,26 @@
+id: unknown_word_handling
+name: Unknown-word handling with rare-word suffix features
+aliases: []
+kind: technique
+category: text
+solves:
+- my tagger labels every word it has never seen as the same category
+- guess the role of a brand-new word from its ending or whether it contains digits
+- use the words that appeared only once in training as stand-ins for words that never appeared
+use_when: test text contains vocabulary missing from the training data
+avoid_when: ''
+related:
+- hidden_markov_model
+- laplace_smoothing
+- bag_of_words
+sources:
+  lectures: []
+  homework:
+  - file: B551/hw3
+    problem: tagging words with their part of speech
+courses:
+- B551
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

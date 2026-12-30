@@ -1,0 +1,25 @@
+id: chaining
+name: Collision resolution by chaining
+aliases:
+- chaining
+kind: technique
+category: data structures
+solves:
+- two different keys land in the same slot and I need both stored
+- let each slot hold a short list of every key that maps there
+use_when: collisions are expected and slots can hold linked lists
+avoid_when: ''
+related:
+- hash_table
+- load_factor
+sources:
+  lectures:
+  - file: B505/L09
+    slides: 5,7-9
+  homework: []
+courses:
+- B505
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

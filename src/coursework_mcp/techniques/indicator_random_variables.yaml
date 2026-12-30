@@ -1,0 +1,27 @@
+id: indicator_random_variables
+name: Indicator random variables
+aliases:
+- indicator random variable
+kind: concept
+category: probability
+solves:
+- work out how many times something is expected to happen across many trials
+- turn the chance of an event into an expected count I can add up over steps
+use_when: an expected total can be written as a sum of yes/no events
+avoid_when: ''
+related:
+- probabilistic_analysis
+- randomized_algorithms
+sources:
+  lectures:
+  - file: B505/L03
+    slides: 1-4,7-8
+  homework:
+  - file: B505/hw3
+    problem: the hat-check problem
+courses:
+- B505
+coverage: taught
+evidence: assignment
+known: true
+status: reviewed

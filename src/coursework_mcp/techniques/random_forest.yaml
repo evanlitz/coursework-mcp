@@ -1,0 +1,35 @@
+id: random_forest
+name: Random forest
+aliases:
+- RandomForestClassifier
+kind: technique
+category: ensembles
+solves:
+- a single tree overfits and flips its answer with small data changes
+- need a strong out-of-the-box model for tabular data
+- want a quick read on which inputs matter most
+use_when: tabular data; strong default
+avoid_when: ''
+related:
+- decision_tree
+- bagging
+- feature_importance
+sources:
+  lectures:
+  - file: P556/L11
+    slides: 3,11-14
+  - file: P556/L10
+    slides: '21'
+  - file: P556/L04
+    slides: '22'
+  homework:
+  - file: P556/hw2
+    problem: classifying rocks
+  - file: P556/hw2
+    problem: predicting the age of abalone
+courses:
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

@@ -1,0 +1,31 @@
+id: first_order_logic
+name: First-order logic
+aliases:
+- FOL
+- predicate calculus
+kind: technique
+category: logic
+solves:
+- write one general rule like 'every parent's parent is a grandparent' instead of a rule per person
+- represent objects, their properties and relations between them so a program can reason
+- translate English statements into precise rules without ambiguity
+use_when: the domain has many objects that follow the same rules
+avoid_when: 'facts are uncertain or graded: use bayesian_network'
+related:
+- propositional_logic
+- forward_chaining
+- backward_chaining
+- situation_calculus
+sources:
+  lectures:
+  - file: B551/L06
+    slides: 83-100,41
+  homework:
+  - file: B551/hw2
+    problem: answering questions about Camelot from facts and rules
+courses:
+- B551
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

@@ -1,0 +1,30 @@
+id: k_means
+name: K-means clustering
+aliases:
+- KMeans
+kind: technique
+category: clustering
+solves:
+- group customers into segments when nobody has labeled them
+- results change between runs because of a bad random start
+- reduce a photo to a handful of representative colors
+use_when: roughly round, similar-sized groups; scale features first
+avoid_when: groups of very different sizes, densities or elongated shapes
+related:
+- elbow_method
+- silhouette_score
+- gaussian_mixture_model
+- dbscan
+sources:
+  lectures:
+  - file: P556/L13
+    slides: 2-10,17-21
+  homework:
+  - file: P556/hw3
+    problem: clustering images of objects
+courses:
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

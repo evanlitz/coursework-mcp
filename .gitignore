@@ -1,0 +1,54 @@
+# Course materials (copyrighted slides, answer keys, my homework) and derived data
+raw/
+processed/
+db/
+reports/
+scratch/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Secrets and local config
+.env
+.env.*
+*.key
+
+# AI assistant files and generated notes (keep only README.md)
+AGENTS.md
+CLAUDE.md
+.agents/
+.claude/
+.codex/
+context/
+prompts/
+*.md
+!/README.md
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Shared agent setup (Codex / Claude Code) ---
+!.env.example
+*.pem
+CLAUDE.local.md
+AGENTS.local.md
+.claude/settings.local.json
+.codex/config.local.toml
+.obsidian/workspace.json
+.obsidian/workspaces.json
+
+# Kept private
+catalog/
+eval/
+scripts/

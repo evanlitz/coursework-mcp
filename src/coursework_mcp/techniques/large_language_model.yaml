@@ -1,0 +1,47 @@
+id: large_language_model
+name: Large language models (next-token prediction)
+aliases:
+- Decoder-only LLM and next-token generation
+- LLM
+- autoregressive prediction
+- large language model
+- decoder-only transformer
+- next-token prediction
+kind: technique
+category: llms
+solves:
+- generate fluent text that continues or answers a prompt
+- generate text one piece at a time, each choice based on everything written so far
+- learn from huge amounts of raw text without anyone labeling it
+- picking the single most likely next word each time leads to bland or dead-end text
+use_when: open-ended language tasks
+avoid_when: 'answers must be guaranteed correct: pair with a verifier (generate_and_test)'
+related:
+- transformer
+- tokenization
+- pretraining_finetuning
+- beam_search
+- speculative_decoding
+- chain_of_thought
+sources:
+  lectures:
+  - file: P556/L15
+    slides: 2-5
+  - file: P556/L18
+    slides: '21'
+  - file: B551/L11
+    slides: 10-11,13-15
+  - file: B551/L01
+    slides: '19'
+  homework:
+  - file: P556/hw3
+    problem: chatbot that answers from lecture slides
+  - file: B551/hw3
+    problem: getting an LLM to play Notakto
+courses:
+- B551
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

@@ -1,0 +1,41 @@
+id: llm_agents
+name: LLM agents and harnesses (tool calling)
+aliases:
+- Tool-using LLM agents (ReAct)
+- agent harness
+- function calling
+- tool calls
+- ReAct
+- LLM agents
+- agentic systems
+kind: technique
+category: llms
+solves:
+- let the model run tests, read files and act in a loop until a task is done
+- let the model call tools, read the results, and decide its next step in a loop
+- let a chatbot trigger code in my app, filling in the inputs itself
+- the assistant has to work with files, databases or the web it can only partly see
+use_when: multi-step tasks that need external actions
+avoid_when: ''
+related:
+- model_context_protocol
+- retrieval_augmented_generation
+- large_language_model
+sources:
+  lectures:
+  - file: P556/L15
+    slides: '20'
+  - file: P556/L18
+    slides: '26'
+  - file: B551/L11
+    slides: 22-23
+  homework:
+  - file: P556/hw3
+    problem: MCP server for lecture slides
+courses:
+- B551
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

@@ -1,0 +1,26 @@
+id: multiplication_hashing
+name: Hashing by multiplication
+aliases:
+- multiplication method
+kind: technique
+category: data structures
+solves:
+- spread integer keys across slots without having to pick a prime table size
+- generate several different key-to-slot functions by changing one constant
+use_when: you don't want hashing quality to depend on choosing a particular table size
+avoid_when: ''
+related:
+- hash_table
+- division_hashing
+- universal_hashing
+sources:
+  lectures:
+  - file: B505/L09
+    slides: 10-11
+  homework: []
+courses:
+- B505
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

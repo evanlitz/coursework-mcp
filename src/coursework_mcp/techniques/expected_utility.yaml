@@ -1,0 +1,25 @@
+id: expected_utility
+name: Expected utility (decision under uncertainty)
+aliases: []
+kind: concept
+category: decision making
+solves:
+- choose an option when the outcome depends on something uncertain like the weather
+- weigh how good each outcome is by how likely it is and pick the best average
+use_when: outcomes are uncertain but their probabilities and values can be estimated
+avoid_when: ''
+related:
+- utility_based_agent
+- bayesian_network
+- expectiminimax
+sources:
+  lectures:
+  - file: B551/L09
+    slides: 28-30
+  homework: []
+courses:
+- B551
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

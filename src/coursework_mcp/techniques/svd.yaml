@@ -1,0 +1,27 @@
+id: svd
+name: Singular value decomposition
+aliases:
+- SVD
+kind: technique
+category: linear algebra
+solves:
+- break a data matrix into rotation and stretch pieces to find its main directions
+- solve a least-squares fit stably even when some columns are redundant
+use_when: need principal directions or a stable least-squares solve
+avoid_when: 'the data has a huge number of columns: the cost climbs steeply with each one added'
+related:
+- pca
+- normal_equation
+sources:
+  lectures:
+  - file: P556/L12
+    slides: 24-25
+  - file: P556/L05
+    slides: 15-17
+  homework: []
+courses:
+- P556
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

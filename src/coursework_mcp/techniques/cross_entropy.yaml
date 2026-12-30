@@ -1,0 +1,34 @@
+id: cross_entropy
+name: Cross-entropy (log loss)
+aliases:
+- log loss
+- negative log-likelihood
+kind: metric
+category: loss functions
+solves:
+- penalize a model that is confidently wrong about the right category
+- need a training loss for predicted probabilities over categories
+- score how well predicted probabilities match what actually happened
+use_when: training any probabilistic classifier or next-word predictor
+avoid_when: 'predicting continuous numbers: use mean_squared_error'
+related:
+- logistic_regression
+- softmax_regression
+- maximum_likelihood_estimation
+sources:
+  lectures:
+  - file: P556/L07
+    slides: 7-9,12,10-11
+  - file: P556/L08
+    slides: 6-8
+  - file: P556/L15
+    slides: '4'
+  - file: P556/L17
+    slides: '5'
+  homework: []
+courses:
+- P556
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

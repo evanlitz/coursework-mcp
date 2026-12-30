@@ -1,0 +1,29 @@
+id: search_algorithm_properties
+name: Completeness and optimality of search
+aliases:
+- complete
+- optimal
+kind: concept
+category: search
+solves:
+- will my search always find an answer if one exists, or can it run forever
+- is the answer it returns guaranteed to be the cheapest one
+- compare search strategies by how much time and memory they need
+use_when: choosing between search strategies
+avoid_when: ''
+related:
+- depth_first_search
+- breadth_first_search
+- dijkstra
+- a_star
+sources:
+  lectures:
+  - file: B551/L02
+    slides: 39-41,44,52
+  homework: []
+courses:
+- B551
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

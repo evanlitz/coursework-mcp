@@ -1,0 +1,30 @@
+id: normal_equation
+name: Normal equation (closed-form least squares)
+aliases:
+- closed-form solution
+kind: technique
+category: optimization
+solves:
+- solve for the best-fit line weights directly in one shot, with no iterations or learning rate
+- check that a linear model from a library gives the same weights as a direct calculation
+use_when: few features (up to thousands) and data fits in memory
+avoid_when: 'very many features (100k+): use gradient_descent; some features are redundant: use svd'
+related:
+- linear_regression
+- svd
+- gradient_descent
+sources:
+  lectures:
+  - file: P556/L05
+    slides: 7-17
+  - file: P556/L06
+    slides: 5,19
+  homework:
+  - file: P556/hw1
+    problem: predicting happiness scores
+courses:
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

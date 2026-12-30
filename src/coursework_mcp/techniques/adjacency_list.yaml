@@ -1,0 +1,27 @@
+id: adjacency_list
+name: Adjacency list
+aliases: []
+kind: technique
+category: graphs
+solves:
+- store a large network with few connections per node without wasting memory
+- quickly loop over all direct neighbors of a node, optionally with edge weights
+use_when: the graph is sparse
+avoid_when: ''
+related:
+- adjacency_matrix
+- breadth_first_search
+- depth_first_search
+sources:
+  lectures:
+  - file: B505/L11
+    slides: 2-10
+  homework:
+  - file: B505/hw5
+    problem: writing depth-first search
+courses:
+- B505
+coverage: taught
+evidence: assignment
+known: true
+status: reviewed

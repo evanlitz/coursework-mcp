@@ -1,0 +1,26 @@
+id: simulated_annealing
+name: Simulated annealing
+aliases:
+- SA
+kind: technique
+category: optimization
+solves:
+- occasionally accept a worse option so the optimizer can escape a local trap
+- get a good tour through a list of cities without trying every ordering
+- start exploring wildly and settle down gradually as time runs out
+use_when: the cost landscape is bumpy with many local optima
+avoid_when: ''
+related:
+- hill_climbing
+- genetic_algorithm
+sources:
+  lectures:
+  - file: B551/L04
+    slides: 24-34
+  homework: []
+courses:
+- B551
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

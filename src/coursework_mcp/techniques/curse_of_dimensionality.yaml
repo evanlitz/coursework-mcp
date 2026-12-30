@@ -1,0 +1,25 @@
+id: curse_of_dimensionality
+name: Curse of dimensionality
+aliases: []
+kind: concept
+category: dimensionality reduction
+solves:
+- with thousands of input columns every example ends up far from every other
+- adding more columns makes the model worse unless I get far more data
+use_when: deciding whether to reduce the number of features
+avoid_when: ''
+related:
+- pca
+- k_nearest_neighbors
+- locally_linear_embedding
+sources:
+  lectures:
+  - file: P556/L12
+    slides: 3-6
+  homework: []
+courses:
+- P556
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

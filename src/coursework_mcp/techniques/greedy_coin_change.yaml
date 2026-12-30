@@ -1,0 +1,25 @@
+id: greedy_coin_change
+name: Greedy coin change
+aliases:
+- making change
+kind: technique
+category: greedy
+solves:
+- give back an amount of money using as few coins as possible
+- break a total into standard unit sizes, using the biggest pieces first
+use_when: the denominations are like U.S. coins, where taking the largest coin first is safe
+avoid_when: ''
+related:
+- greedy_algorithm
+- dynamic_programming
+sources:
+  lectures: []
+  homework:
+  - file: B505/hw4
+    problem: making change with the fewest coins
+courses:
+- B505
+coverage: taught
+evidence: assignment
+known: true
+status: reviewed

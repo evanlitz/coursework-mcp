@@ -1,0 +1,28 @@
+id: llm_answer_evaluation
+name: Evaluating LLM setups on held-out questions (keyword scoring and manual review)
+aliases: []
+kind: technique
+category: llms
+solves:
+- which version of my chatbot gives correct answers more often, and by how much
+- check whether the passages pulled from my documents even contained the answer
+- answers cite a source that looks real but doesn't support the claim
+- need an automatic correct/incorrect score for free-text answers, then spot-check it by hand
+use_when: comparing prompting, retrieval and fine-tuning variants of the same model
+avoid_when: 'very few test questions: one question swings the score a lot'
+related:
+- retrieval_augmented_generation
+- lora
+- accuracy
+- train_test_split
+sources:
+  lectures: []
+  homework:
+  - file: P556/hw3
+    problem: comparing a plain, retrieval and fine-tuned chatbot
+courses:
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

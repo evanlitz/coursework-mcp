@@ -1,0 +1,26 @@
+id: graphrag
+name: GraphRAG and knowledge graphs
+aliases:
+- GraphRAG
+kind: technique
+category: generative ai
+solves:
+- answer questions that need connecting facts spread across several separate documents
+- summarize themes across a whole collection, not just the few passages that match
+- extract entities and relationships from text so they can be traversed
+use_when: corpus-wide or multi-hop questions with traceable sources
+avoid_when: ''
+related:
+- retrieval_augmented_generation
+- first_order_logic
+sources:
+  lectures:
+  - file: B551/L11
+    slides: '26'
+  homework: []
+courses:
+- B551
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

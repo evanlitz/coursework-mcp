@@ -1,0 +1,35 @@
+id: dijkstra
+name: Dijkstra's algorithm
+aliases:
+- Uniform-cost search
+- UCS
+kind: technique
+category: graphs
+solves:
+- find the cheapest way from my starting point to every other place when every hop costs something
+- cheapest route when each hop has its own cost
+- fastest trip times from one location on a road map
+- always grow the partial path that has cost the least so far until the goal is reached
+use_when: all edge weights are non-negative
+avoid_when: 'some edges have negative weights: use bellman_ford'
+related:
+- bellman_ford
+- dag_shortest_paths
+- edge_relaxation
+- priority_queue
+- breadth_first_search
+- a_star
+sources:
+  lectures:
+  - file: B505/L13
+    slides: 1-2,16-19
+  - file: B551/L02
+    slides: 49-54
+  homework: []
+courses:
+- B505
+- B551
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

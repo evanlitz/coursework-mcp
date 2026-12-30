@@ -1,0 +1,27 @@
+id: huffman_coding
+name: Huffman coding
+aliases:
+- Huffman codes
+kind: technique
+category: compression
+solves:
+- shrink a text file by giving common characters short bit strings and rare ones long bit strings
+- cut storage or network bandwidth for data with a skewed character distribution
+- design codewords that can be decoded unambiguously with no separators
+use_when: symbol frequencies are known and uneven
+avoid_when: ''
+related:
+- greedy_algorithm
+- priority_queue
+- binary_heap
+sources:
+  lectures:
+  - file: B505/L06
+    slides: 12-21
+  homework: []
+courses:
+- B505
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

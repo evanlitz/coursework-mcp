@@ -1,0 +1,27 @@
+id: situation_calculus
+name: Situation calculus
+aliases: []
+kind: technique
+category: planning
+solves:
+- reason about how facts change as a sequence of actions is performed
+- ask a logic engine to find a sequence of actions that makes a goal true
+use_when: you want planning expressed purely as logical inference
+avoid_when: 'efficiency matters: theorem proving is slow, use strips_planning'
+related:
+- first_order_logic
+- frame_problem
+- strips_planning
+sources:
+  lectures:
+  - file: B551/L06
+    slides: 101-107
+  - file: B551/L07
+    slides: 29-39
+  homework: []
+courses:
+- B551
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

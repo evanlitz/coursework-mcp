@@ -1,0 +1,42 @@
+id: mean_squared_error
+name: Regression error metrics (MSE/RMSE, MAE)
+aliases:
+- RMSE
+- MSE
+- root mean square error
+- Mean absolute error
+- MAE
+- average absolute deviation
+kind: metric
+category: regression metrics
+solves:
+- how far off are my numeric predictions on average, punishing big misses more
+- need a single number to compare price or quantity predictors
+- a loss to minimize when fitting a line or curve to numbers
+- a few extreme outliers dominate my error score
+use_when: errors are roughly bell-shaped with rare outliers
+avoid_when: 'many outliers: prefer the absolute-error version'
+related:
+- linear_regression
+- maximum_likelihood_estimation
+sources:
+  lectures:
+  - file: P556/L03
+    slides: 10-18
+  - file: P556/L05
+    slides: '6'
+  - file: P556/L07
+    slides: 10-11
+  - file: P556/L17
+    slides: '4'
+  homework:
+  - file: P556/hw1
+    problem: predicting happiness scores
+  - file: P556/hw1
+    problem: predicting diamond prices
+courses:
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

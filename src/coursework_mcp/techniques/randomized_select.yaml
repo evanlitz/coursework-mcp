@@ -1,0 +1,29 @@
+id: randomized_select
+name: Randomized selection (quickselect)
+aliases:
+- quickselect
+- randomized quickselect
+kind: technique
+category: searching
+solves:
+- find the median or the 10th smallest value in a big unsorted list without ordering the whole thing
+- pull out one rank position from millions of numbers in about one pass worth of work
+- values span a huge range, so counting-based tricks don't apply, but I only need one ranked item
+use_when: you need a single order statistic and expected linear time is acceptable
+avoid_when: ''
+related:
+- quicksort
+- randomized_quicksort
+- randomized_algorithms
+- divide_and_conquer
+sources:
+  lectures: []
+  homework:
+  - file: B505/hw4
+    problem: finding the k-th smallest number
+courses:
+- B505
+coverage: taught
+evidence: assignment
+known: true
+status: reviewed

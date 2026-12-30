@@ -1,0 +1,25 @@
+id: overlapping_subproblems
+name: Overlapping subproblems
+aliases: []
+kind: concept
+category: design paradigms
+solves:
+- figure out why a plain recursive solution blows up to exponential time on modest inputs
+- spot that the same sub-question is being asked many times in the call tree
+use_when: deciding whether caching or a table will pay off
+avoid_when: ''
+related:
+- dynamic_programming
+- memoization
+- recurrence_relations
+sources:
+  lectures:
+  - file: B505/L04
+    slides: 9-12
+  homework: []
+courses:
+- B505
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

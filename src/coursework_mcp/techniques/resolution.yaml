@@ -1,0 +1,27 @@
+id: resolution
+name: Resolution refutation
+aliases:
+- resolution
+kind: technique
+category: logic
+solves:
+- check that a conclusion follows by adding its negation to my facts and looking for a clash
+- one mechanical rule that can prove anything that actually follows from my facts
+- my rules include 'either/or' statements that simple if-then chaining can't handle
+use_when: you need a complete prover for a specific query and rules are not limited to simple if-then form
+avoid_when: 'rules are all simple if-then (Horn clauses): forward_chaining is already complete for those'
+related:
+- logical_inference_rules
+- backward_chaining
+- model_checking
+sources:
+  lectures:
+  - file: B551/L06
+    slides: 73-77,126-130,116-117
+  homework: []
+courses:
+- B551
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

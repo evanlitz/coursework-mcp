@@ -1,0 +1,26 @@
+id: greedy_best_first_search
+name: Greedy best-first search
+aliases:
+- greedy search
+kind: technique
+category: search
+solves:
+- head straight for whatever looks closest to the target to get some answer fast
+- use a rough distance-to-goal guess to decide which option to explore next
+use_when: speed matters more than finding the cheapest path
+avoid_when: 'you need the best path; it ignores cost so far and can be led astray: use a_star with a consistent heuristic'
+related:
+- a_star
+- hill_climbing
+- admissible_heuristic
+sources:
+  lectures:
+  - file: B551/L03
+    slides: 4-13,42
+  homework: []
+courses:
+- B551
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

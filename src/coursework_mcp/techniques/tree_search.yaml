@@ -1,0 +1,32 @@
+id: tree_search
+name: Generic tree search with a frontier
+aliases: []
+kind: technique
+category: search
+solves:
+- write one exploration loop and swap the to-do list type to get different search behaviors
+- systematically try alternatives from a start point until something satisfies the goal
+use_when: building any systematic search; choose stack, queue or priority queue for the frontier
+avoid_when: 'many paths lead to the same state: add a visited set (graph_search)'
+related:
+- depth_first_search
+- breadth_first_search
+- dijkstra
+- graph_search
+sources:
+  lectures:
+  - file: B551/L02
+    slides: 25-35,54-55
+  - file: B551/L03
+    slides: 34,36
+  homework:
+  - file: B551/hw0
+    problem: placing garden gnomes that can't see each other
+  - file: B551/hw0
+    problem: balancing services across two servers
+courses:
+- B551
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

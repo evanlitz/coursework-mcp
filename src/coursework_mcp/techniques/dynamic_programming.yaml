@@ -1,0 +1,48 @@
+id: dynamic_programming
+name: Dynamic programming
+aliases:
+- DP
+kind: technique
+category: design paradigms
+solves:
+- my recursive solution recomputes the same smaller answers over and over and takes forever
+- the same subproblem gets solved over and over inside my recursive search
+- find the best overall plan by combining best answers to smaller pieces of the problem
+- find the provably cheapest way to split a group of people into small teams when the group is modest in size
+use_when: the problem has optimal substructure and overlapping subproblems
+avoid_when: 'a single local choice is provably safe: use greedy_algorithm'
+related:
+- memoization
+- bottom_up_tabulation
+- optimal_substructure
+- overlapping_subproblems
+- greedy_algorithm
+- divide_and_conquer
+- viterbi
+- minimax
+sources:
+  lectures:
+  - file: B505/L04
+    slides: 1-2,12
+  - file: B505/L05
+    slides: 7-10
+  - file: B505/L06
+    slides: 1,6-7
+  - file: B551/L09
+    slides: '69'
+  homework:
+  - file: B505/hw3
+    problem: cheapest order to multiply six matrices
+  - file: B505/hw3
+    problem: counting ways to hop across a row of circles
+  - file: B551/hw1
+    problem: putting students into teams
+  - file: B551/hw3
+    problem: getting an LLM to play Notakto
+courses:
+- B505
+- B551
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

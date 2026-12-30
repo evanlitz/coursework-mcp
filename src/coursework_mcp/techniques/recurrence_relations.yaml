@@ -1,0 +1,42 @@
+id: recurrence_relations
+name: Recurrence relations
+aliases:
+- recurrence
+kind: concept
+category: analysis
+solves:
+- work out the running time of a function that calls itself on smaller inputs
+- write down how the cost of a big input breaks into the cost of its smaller pieces plus the glue work
+use_when: analyzing recursive or divide-and-conquer code
+avoid_when: ''
+related:
+- master_theorem
+- recursion_tree_method
+- substitution_method
+- divide_and_conquer
+- big_o_analysis
+sources:
+  lectures:
+  - file: B505/L04
+    slides: '11'
+  - file: B505/L05
+    slides: '6'
+  - file: B505/L07
+    slides: 15-17,26
+  homework:
+  - file: B505/hw2
+    problem: proving a recurrence is linear
+  - file: B505/hw2
+    problem: recursion tree for a three-way split
+  - file: B505/hw3
+    problem: solving recurrences with the master method
+  - file: B505/hw3
+    problem: solving recurrences by guessing, then checking
+  - file: B505/hw4
+    problem: finding the k-th smallest number
+courses:
+- B505
+coverage: taught
+evidence: assignment
+known: true
+status: reviewed

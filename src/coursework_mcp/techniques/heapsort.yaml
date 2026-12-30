@@ -1,0 +1,28 @@
+id: heapsort
+name: Heapsort
+aliases: []
+kind: technique
+category: sorting
+solves:
+- guaranteed n log n ordering without any extra array
+- order items in place when the worst case must stay fast
+use_when: you need in-place sorting with a worst-case guarantee
+avoid_when: stability is required
+related:
+- binary_heap
+- merge_sort
+- quicksort
+- in_place_sorting
+sources:
+  lectures:
+  - file: B505/L07
+    slides: 20,29-30
+  homework:
+  - file: B505/hw4
+    problem: comparison table of sorting algorithms
+courses:
+- B505
+coverage: taught
+evidence: assignment
+known: true
+status: reviewed

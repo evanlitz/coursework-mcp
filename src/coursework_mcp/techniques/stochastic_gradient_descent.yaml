@@ -1,0 +1,37 @@
+id: stochastic_gradient_descent
+name: Stochastic and mini-batch gradient descent
+aliases:
+- SGD
+- mini-batch gradient descent
+- SGDRegressor
+- SGDClassifier
+kind: technique
+category: optimization
+solves:
+- the training set is huge and each full pass over it is too slow
+- want to update the model a few examples at a time, even when data doesn't fit in memory
+- full-data updates get stuck in a shallow dip of the error surface
+use_when: large datasets or streaming data
+avoid_when: 'linear_regression on fixed data that fits in memory, with few features: normal_equation or svd is fast and has no settings to tune'
+related:
+- gradient_descent
+- online_learning
+sources:
+  lectures:
+  - file: P556/L05
+    slides: 28-36
+  - file: P556/L04
+    slides: '5'
+  - file: P556/L06
+    slides: '20'
+  homework:
+  - file: P556/hw1
+    problem: predicting happiness scores
+  - file: P556/hw1
+    problem: predicting diamond prices
+courses:
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

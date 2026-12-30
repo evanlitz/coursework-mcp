@@ -1,0 +1,29 @@
+id: directed_acyclic_graph
+name: Directed acyclic graph
+aliases:
+- DAG
+- acyclic graph
+kind: concept
+category: graphs
+solves:
+- model tasks with one-way dependencies where nothing can depend on itself in a loop
+- know when a network has no cycles so simpler, faster path methods apply
+use_when: relationships have direction and no cycles
+avoid_when: ''
+related:
+- topological_sort
+- dag_shortest_paths
+- depth_first_search
+sources:
+  lectures:
+  - file: B505/L11
+    slides: 3-7,25
+  - file: B505/L13
+    slides: '13'
+  homework: []
+courses:
+- B505
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

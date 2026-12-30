@@ -1,0 +1,38 @@
+id: best_worst_average_case
+name: Best-, worst- and average-case analysis
+aliases:
+- worst-case analysis
+- best-case scenario
+- average-case analysis
+kind: concept
+category: analysis
+solves:
+- my function is fast on some inputs and painfully slow on others and I want to know which inputs hurt
+- guarantee a maximum response time even on the most unlucky input
+- already-sorted or reverse-ordered data makes the same code behave very differently
+use_when: running time depends on the shape of the input, not just its size
+avoid_when: ''
+related:
+- big_o_analysis
+- probabilistic_analysis
+- insertion_sort
+- quicksort
+sources:
+  lectures:
+  - file: B505/L02
+    slides: 24-32,38-39
+  - file: B505/L07
+    slides: 15-17
+  homework:
+  - file: B505/hw1
+    problem: removing a wasted step from insertion sort
+  - file: B505/hw2
+    problem: average case of insertion sort
+  - file: B505/hw4
+    problem: comparison table of sorting algorithms
+courses:
+- B505
+coverage: taught
+evidence: assignment
+known: true
+status: reviewed

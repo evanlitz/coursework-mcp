@@ -1,0 +1,29 @@
+id: embeddings
+name: Embeddings (vector representations)
+aliases:
+- embedding
+- word vectors
+kind: technique
+category: nlp
+solves:
+- turn words or text chunks into lists of numbers so similar meanings end up close together
+- find documents that mean the same thing even when they use different words
+use_when: comparing or feeding text to models by meaning
+avoid_when: ''
+related:
+- tokenization
+- cosine_similarity
+- retrieval_augmented_generation
+sources:
+  lectures:
+  - file: P556/L15
+    slides: 3,19
+  homework:
+  - file: P556/hw3
+    problem: chatbot that answers from lecture slides
+courses:
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

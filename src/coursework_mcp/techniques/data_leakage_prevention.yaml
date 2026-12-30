@@ -1,0 +1,31 @@
+id: data_leakage_prevention
+name: Preventing data leakage (fit preprocessing on training data only)
+aliases: []
+kind: technique
+category: model selection
+solves:
+- validation scores look better than what I get on truly new data
+- the scaler or fill-in values were computed using rows that should have been held out
+- a feature secretly encodes the answer, so the model gets everything right for the wrong reason
+use_when: any preprocessing that learns from data (scaling, filling gaps) combined with validation or cross-validation
+avoid_when: ''
+related:
+- cross_validation
+- train_test_split
+- feature_scaling
+- missing_value_imputation
+sources:
+  lectures: []
+  homework:
+  - file: P556/hw1
+    problem: predicting happiness scores
+  - file: P556/hw2
+    problem: classifying rocks
+  - file: P556/hw2
+    problem: predicting the age of abalone
+courses:
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

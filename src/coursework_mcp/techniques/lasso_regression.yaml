@@ -1,0 +1,31 @@
+id: lasso_regression
+name: Lasso regression (L1 regularization)
+aliases:
+- L1 penalty
+- Least Absolute Shrinkage and Selection Operator
+kind: technique
+category: regularization
+solves:
+- I suspect only a few of my inputs actually matter and want the rest zeroed out
+- need a sparse model that automatically drops useless inputs
+use_when: you expect only a few useful features
+avoid_when: 'more features than rows or strongly correlated features: use elastic_net'
+related:
+- ridge_regression
+- elastic_net
+- feature_selection
+sources:
+  lectures:
+  - file: P556/L06
+    slides: 21-24,26
+  homework:
+  - file: P556/hw1
+    problem: predicting happiness scores
+  - file: P556/hw1
+    problem: predicting diamond prices
+courses:
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

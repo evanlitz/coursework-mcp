@@ -1,0 +1,35 @@
+id: gaussian_mixture_model
+name: Gaussian mixture model
+aliases:
+- GMM
+- mixture of Gaussians
+kind: technique
+category: clustering
+solves:
+- groups are elliptical or have different sizes and orientations
+- want the probability that each point belongs to each group instead of a single hard assignment
+- recover the hidden bell curves that were blended together in my data
+use_when: elliptical groups; need soft assignments or density estimates
+avoid_when: 'many dimensions with few rows: constrain the shapes'
+related:
+- expectation_maximization
+- k_means
+- anomaly_detection
+- bic_aic
+sources:
+  lectures:
+  - file: P556/L14
+    slides: 3-7,9,17-20
+  - file: P556/L13
+    slides: 7,29
+  homework:
+  - file: P556/hw3
+    problem: clustering images of objects
+  - file: P556/hw3
+    problem: generating new images of objects
+courses:
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

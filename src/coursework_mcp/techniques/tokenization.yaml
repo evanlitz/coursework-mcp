@@ -1,0 +1,27 @@
+id: tokenization
+name: Tokenization (byte-pair encoding)
+aliases:
+- byte-pair encoding
+- BPE
+kind: technique
+category: nlp
+solves:
+- split raw text into words or pieces of words that a model can turn into numbers
+- estimate how much text fits in a model's budget
+use_when: feeding text to any language model
+avoid_when: ''
+related:
+- embeddings
+- large_language_model
+- context_window
+sources:
+  lectures:
+  - file: P556/L15
+    slides: 3,18
+  homework: []
+courses:
+- P556
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

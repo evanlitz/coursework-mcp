@@ -1,0 +1,26 @@
+id: rlhf
+name: Reinforcement learning from human feedback
+aliases:
+- RLHF
+kind: technique
+category: generative ai
+solves:
+- steer a pre-trained text model to be helpful and safe using people's rankings of its answers
+- the tuned model games the scoring system, so keep it close to the original
+use_when: aligning a generative model to human preferences
+avoid_when: 'you want to skip training a separate scorer and RL loop: use direct_preference_optimization on the same ranked pairs'
+related:
+- direct_preference_optimization
+- rlvr
+- llm_sycophancy
+sources:
+  lectures:
+  - file: B551/L11
+    slides: '27'
+  homework: []
+courses:
+- B551
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

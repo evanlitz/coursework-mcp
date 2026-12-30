@@ -1,0 +1,31 @@
+id: prim
+name: Prim's algorithm
+aliases:
+- MST-Prim
+kind: technique
+category: graphs
+solves:
+- grow a cheapest network outward from one starting site, always adding the cheapest new link
+- lay out a road or utility network that reaches every location at minimum total cost
+use_when: undirected weighted graph; a priority queue is available
+avoid_when: graph is directed
+related:
+- kruskal
+- priority_queue
+- binary_heap
+- greedy_algorithm
+sources:
+  lectures:
+  - file: B505/L12
+    slides: 1-4,7-9,17-20
+  homework:
+  - file: B505/hw6
+    problem: speeding up Prim's when edge weights are small integers
+  - file: B505/hw6
+    problem: finding a minimum spanning tree by hand
+courses:
+- B505
+coverage: taught
+evidence: assignment
+known: true
+status: reviewed

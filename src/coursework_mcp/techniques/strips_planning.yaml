@@ -1,0 +1,32 @@
+id: strips_planning
+name: STRIPS planning (state-space planning)
+aliases:
+- STRIPS
+kind: technique
+category: planning
+solves:
+- describe each action by what must be true before and what it adds or removes afterward
+- plan a chore like packing and mailing a parcel without the search blowing up on irrelevant actions
+- keep a set of true statements and have each action add or delete some of them
+use_when: actions have clear preconditions and effects in a fully known world
+avoid_when: 'many step orders are equally valid: use partial_order_planning'
+related:
+- situation_calculus
+- partial_order_planning
+- relaxed_problem_heuristic
+- frame_problem
+sources:
+  lectures:
+  - file: B551/L07
+    slides: 4-9,40-42,125-127,47-48
+  - file: B551/L11
+    slides: '24'
+  homework:
+  - file: B551/hw2
+    problem: robot planning with a key and locked doors
+courses:
+- B551
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

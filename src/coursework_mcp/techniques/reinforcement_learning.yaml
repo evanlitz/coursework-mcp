@@ -1,0 +1,24 @@
+id: reinforcement_learning
+name: Reinforcement learning
+aliases: []
+kind: concept
+category: learning paradigms
+solves:
+- an agent has to learn by trial and error which actions earn the most reward over time
+- there are no correct answers to copy, only rewards or penalties after acting
+use_when: feedback arrives as rewards after actions rather than as labeled examples
+avoid_when: ''
+related:
+- rlvr
+- pretraining_finetuning
+sources:
+  lectures:
+  - file: P556/L02
+    slides: '16'
+  homework: []
+courses:
+- P556
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

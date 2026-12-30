@@ -1,0 +1,27 @@
+id: recurrent_neural_network
+name: Recurrent neural network / LSTM
+aliases:
+- RNN
+- LSTM
+- long short-term memory
+kind: technique
+category: neural networks
+solves:
+- process a sequence one item at a time while carrying a running summary
+- my sequence model forgets things from early in long inputs
+use_when: modeling sequences when parallel training is not essential
+avoid_when: 'long contexts and fast training matter: use transformer'
+related:
+- transformer
+- self_attention
+sources:
+  lectures:
+  - file: B551/L11
+    slides: 2-3
+  homework: []
+courses:
+- B551
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

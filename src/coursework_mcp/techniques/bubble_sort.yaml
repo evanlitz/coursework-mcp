@@ -1,0 +1,26 @@
+id: bubble_sort
+name: Bubble sort
+aliases: []
+kind: technique
+category: sorting
+solves:
+- order a small list in place while keeping equal records in their original order
+- the simplest possible ordering routine that only swaps neighbors
+use_when: teaching or tiny inputs
+avoid_when: 'inputs are large: quadratic time'
+related:
+- selection_sort
+- insertion_sort
+sources:
+  lectures:
+  - file: B505/L07
+    slides: 8-9
+  homework:
+  - file: B505/hw4
+    problem: comparison table of sorting algorithms
+courses:
+- B505
+coverage: taught
+evidence: assignment
+known: true
+status: reviewed

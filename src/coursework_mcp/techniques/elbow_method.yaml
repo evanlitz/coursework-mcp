@@ -1,0 +1,25 @@
+id: elbow_method
+name: Elbow method
+aliases:
+- elbow
+kind: technique
+category: clustering
+solves:
+- no idea how many groups to split the data into
+- the error keeps shrinking with every group I add, so the lowest error can't tell me how many to use
+use_when: the error curve has a clear bend as the number of groups grows
+avoid_when: 'you need a more precise choice: use silhouette_score'
+related:
+- k_means
+- silhouette_score
+sources:
+  lectures:
+  - file: P556/L13
+    slides: 11-13
+  homework: []
+courses:
+- P556
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

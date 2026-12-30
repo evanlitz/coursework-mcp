@@ -1,0 +1,31 @@
+id: voting_classifier
+name: Voting ensembles (hard and soft voting)
+aliases:
+- hard voting
+- soft voting
+kind: technique
+category: ensembles
+solves:
+- I have several decent models and want a combined prediction that beats each of them
+- let a group of different predictors decide by majority or by averaged confidence
+use_when: you have several diverse, reasonably good models
+avoid_when: the models make the same mistakes
+related:
+- bagging
+- stacking
+- random_forest
+sources:
+  lectures:
+  - file: P556/L11
+    slides: 3-6
+  homework:
+  - file: P556/hw2
+    problem: classifying rocks
+  - file: P556/hw2
+    problem: predicting the age of abalone
+courses:
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

@@ -1,0 +1,27 @@
+id: peas_task_specification
+name: PEAS task specification
+aliases:
+- PEAS
+- performance measure, environment, actuators, sensors
+kind: concept
+category: agents
+solves:
+- write down up front how success is scored, what the system can see and what it can actually do
+- scope an automation project before choosing an algorithm
+- teammates disagree about what the bot is supposed to optimize
+use_when: starting the design of an agent or automated assistant
+avoid_when: ''
+related:
+- rational_agent
+- environment_types
+sources:
+  lectures:
+  - file: B551/L01
+    slides: 82-87
+  homework: []
+courses:
+- B551
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

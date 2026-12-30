@@ -1,0 +1,30 @@
+id: logistic_regression
+name: Logistic regression
+aliases:
+- logit regression
+kind: technique
+category: classification
+solves:
+- estimate the probability that an email is spam
+- need a yes/no prediction plus a confidence score
+- a simple, interpretable baseline for a two-way decision
+use_when: binary outcomes with a roughly linear boundary
+avoid_when: ''
+related:
+- softmax_regression
+- cross_entropy
+- precision_recall
+- gradient_descent
+sources:
+  lectures:
+  - file: P556/L07
+    slides: 2-8,12-17
+  - file: P556/L06
+    slides: '4'
+  homework: []
+courses:
+- P556
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

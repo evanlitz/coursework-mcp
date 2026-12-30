@@ -1,0 +1,33 @@
+id: iterative_deepening
+name: Iterative deepening search
+aliases:
+- iterative deepening
+kind: technique
+category: search
+solves:
+- find a shortest-step answer without the memory blowup of exploring level by level
+- keep a usable best answer ready at any moment and refine it if more time is left
+- search to a depth cutoff and raise the cutoff if nothing is found
+use_when: solution depth is unknown and memory is limited, or you need an anytime answer
+avoid_when: 'step costs differ and none are negative: use dijkstra'
+related:
+- depth_first_search
+- breadth_first_search
+- evaluation_function
+sources:
+  lectures:
+  - file: B551/L02
+    slides: 46-48,49,52
+  - file: B551/L05
+    slides: '34'
+  homework:
+  - file: B551/hw1
+    problem: playing the pirate board game Fleet
+  - file: B551/hw2
+    problem: robot planning with a key and locked doors
+courses:
+- B551
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

@@ -1,0 +1,29 @@
+id: maximum_likelihood_estimation
+name: Maximum likelihood estimation
+aliases:
+- MLE
+kind: concept
+category: probability
+solves:
+- find the parameter values that best explain the data I observed
+- multiplying many tiny probabilities underflows, so I need sums instead
+- justify why a particular loss function is the right one
+use_when: fitting any probabilistic model
+avoid_when: 'you have a trustworthy prior: consider map_estimation'
+related:
+- map_estimation
+- cross_entropy
+- expectation_maximization
+sources:
+  lectures:
+  - file: P556/L07
+    slides: 9-11
+  - file: P556/L14
+    slides: 25-28,29
+  homework: []
+courses:
+- P556
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

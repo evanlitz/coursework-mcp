@@ -1,0 +1,27 @@
+id: baseline_model
+name: Baseline model (predict the average)
+aliases: []
+kind: concept
+category: evaluation
+solves:
+- is my model actually any good, or would always guessing the average do just as well
+- need a reference error to say how much the real model improves things
+- a heavily penalized model collapsed to predicting the same value for everything
+use_when: reporting the final test error of a model that predicts a number
+avoid_when: ''
+related:
+- mean_squared_error
+- lasso_regression
+sources:
+  lectures: []
+  homework:
+  - file: P556/hw1
+    problem: predicting happiness scores
+  - file: P556/hw1
+    problem: predicting diamond prices
+courses:
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

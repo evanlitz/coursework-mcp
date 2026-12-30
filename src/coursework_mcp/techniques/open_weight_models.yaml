@@ -1,0 +1,26 @@
+id: open_weight_models
+name: 'Running LLMs: open weights, local vs hosted, inference speed'
+aliases:
+- open weights
+kind: concept
+category: llms
+solves:
+- data must not leave my machine, so I need a model I can run locally
+- choose between paying per call to a hosted service, renting GPUs, or buying hardware
+- generation is slow per user or the first word takes long to appear
+use_when: privacy, cost or customization requirements
+avoid_when: 'you need a large model on your own machine: local hardware only runs small or quantized open models'
+related:
+- quantization
+- lora
+sources:
+  lectures:
+  - file: P556/L15
+    slides: 15-17
+  homework: []
+courses:
+- P556
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

@@ -1,0 +1,29 @@
+id: conditional_independence
+name: Independence and conditional independence
+aliases:
+- independence
+- conditional independence
+kind: concept
+category: probability
+solves:
+- two signals look related but are actually both caused by the same hidden factor
+- decide when I can multiply probabilities instead of storing a huge combined table
+use_when: simplifying a probabilistic model
+avoid_when: ''
+related:
+- naive_bayes
+- bayesian_network
+- probability_rules
+sources:
+  lectures:
+  - file: B551/L08
+    slides: 22-24
+  - file: B551/L09
+    slides: 18-20
+  homework: []
+courses:
+- B551
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

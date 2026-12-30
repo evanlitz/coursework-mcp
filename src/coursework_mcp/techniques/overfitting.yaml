@@ -1,0 +1,37 @@
+id: overfitting
+name: Overfitting, underfitting and learning curves
+aliases:
+- underfitting
+- Learning curves
+kind: concept
+category: model selection
+solves:
+- model scores great on training data but badly on new data
+- my model is too simple and gets things wrong even on the examples it trained on
+- deciding whether to make the model more flexible or more constrained
+- would collecting more training data actually help
+use_when: diagnosing why train and test performance differ
+avoid_when: ''
+related:
+- bias_variance_tradeoff
+- ridge_regression
+- early_stopping
+sources:
+  lectures:
+  - file: P556/L02
+    slides: 31-32
+  - file: P556/L06
+    slides: 11-13
+  homework:
+  - file: P556/hw1
+    problem: predicting happiness scores
+  - file: P556/hw2
+    problem: classifying rocks
+  - file: P556/hw3
+    problem: fine-tuning a chatbot on lecture questions
+courses:
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

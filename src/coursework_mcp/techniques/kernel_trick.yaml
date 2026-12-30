@@ -1,0 +1,33 @@
+id: kernel_trick
+name: Kernel trick (polynomial and Gaussian RBF kernels)
+aliases:
+- polynomial kernel
+- Gaussian RBF kernel (similarity features)
+- Gaussian radial basis function
+kind: technique
+category: classification
+solves:
+- data can't be split by a straight line and adding squared columns would blow up the column count
+- get the effect of very high-degree feature combinations without computing them
+- represent each point by how close it is to a set of reference points
+use_when: nonlinear boundaries on small to medium data
+avoid_when: 'very large datasets: kernel methods scale badly'
+related:
+- support_vector_machine
+- polynomial_regression
+- kernel_pca
+sources:
+  lectures:
+  - file: P556/L09
+    slides: 18-25,29-38
+  homework:
+  - file: P556/hw2
+    problem: classifying rocks
+  - file: P556/hw2
+    problem: predicting the age of abalone
+courses:
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

@@ -1,0 +1,27 @@
+id: topological_sort
+name: Topological sort
+aliases: []
+kind: technique
+category: graphs
+solves:
+- order build steps or package installs so every dependency comes before what needs it
+- schedule tasks that have prerequisites into a valid sequence
+use_when: the dependency graph is directed and has no cycles
+avoid_when: 'dependencies contain a cycle: no valid order exists'
+related:
+- depth_first_search
+- directed_acyclic_graph
+- dag_shortest_paths
+sources:
+  lectures:
+  - file: B505/L11
+    slides: 24-26
+  - file: B505/L13
+    slides: 13-15
+  homework: []
+courses:
+- B505
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

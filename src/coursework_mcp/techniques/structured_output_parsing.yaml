@@ -1,0 +1,29 @@
+id: structured_output_parsing
+name: Structured LLM output with schema parsing and validation
+aliases:
+- structured prompt
+- structured output
+kind: technique
+category: generative ai
+solves:
+- the model's reply mixes explanations with the data I asked for and my code can't read it
+- force a language model to answer in JSON that matches a fixed shape
+- a reply that parses fine still breaks the rules, so I need to check its content separately
+- send a malformed reply back with the error and ask for a corrected version
+use_when: program logic consumes model output directly
+avoid_when: 'you need the content to be correct, not only well-formed: a parsed answer can still be wrong, so check its values separately'
+related:
+- large_language_model
+- prompt_engineering
+- generate_and_test
+sources:
+  lectures: []
+  homework:
+  - file: B551/hw3
+    problem: getting an LLM to play Notakto
+courses:
+- B551
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

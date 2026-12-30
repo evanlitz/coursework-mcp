@@ -1,0 +1,24 @@
+id: cryptographic_hashing
+name: Cryptographic hash for string keys
+aliases: []
+kind: technique
+category: data structures
+solves:
+- my keys are strings or vectors, not integers, and I need a slot number for them
+- turn arbitrary bytes into a fixed-length fingerprint
+use_when: keys are strings or byte sequences
+avoid_when: ''
+related:
+- hash_table
+- universal_hashing
+sources:
+  lectures:
+  - file: B505/L09
+    slides: '12'
+  homework: []
+courses:
+- B505
+coverage: mentioned
+evidence: lecture
+known: false
+status: reviewed

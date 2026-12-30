@@ -1,0 +1,29 @@
+id: kruskal
+name: Kruskal's algorithm
+aliases:
+- MST-Kruskal
+kind: technique
+category: graphs
+solves:
+- connect all sites with the least total cable or pipe, with no redundant links
+- pick the cheapest set of connections that still links every node, starting from the cheapest edges overall
+- group nearby points by linking the closest pairs first
+use_when: the graph is undirected and its edges have weights
+avoid_when: graph is directed
+related:
+- prim
+- disjoint_set
+- greedy_algorithm
+sources:
+  lectures:
+  - file: B505/L12
+    slides: 1-16
+  homework:
+  - file: B505/hw6
+    problem: speeding up Kruskal's when edge weights are small integers
+courses:
+- B505
+coverage: taught
+evidence: assignment
+known: true
+status: reviewed

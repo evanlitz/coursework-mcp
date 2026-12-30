@@ -1,0 +1,26 @@
+id: bucket_priority_queue
+name: Priority queue bucketed by small integer keys
+aliases: []
+kind: technique
+category: data structures
+solves:
+- the priority values are small whole numbers from a fixed short range and the usual queue is the bottleneck
+- grab the lowest-priority item and lower an item's priority in constant time when only a few distinct priorities exist
+use_when: keys are integers from a small constant range (e.g. edge weights 1..W in prim)
+avoid_when: 'keys are arbitrary or spread over a huge range: use binary_heap'
+related:
+- priority_queue
+- prim
+- binary_heap
+- counting_sort
+sources:
+  lectures: []
+  homework:
+  - file: B505/hw6
+    problem: speeding up Prim's when edge weights are small integers
+courses:
+- B505
+coverage: taught
+evidence: assignment
+known: true
+status: reviewed

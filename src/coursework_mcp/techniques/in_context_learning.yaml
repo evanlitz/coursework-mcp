@@ -1,0 +1,36 @@
+id: in_context_learning
+name: Zero-shot and few-shot (in-context) learning
+aliases:
+- In-context learning (few-shot prompting)
+- zero-shot learning
+- few-shot prompting
+- few-shot
+- zero-shot
+kind: technique
+category: llms
+solves:
+- get a model to do a new task just by describing it or showing a few examples in the prompt
+- no time or data to retrain the model for each new task
+- adapt to a task without retraining any weights
+use_when: large pretrained models and small task-specific needs
+avoid_when: 'moves or answers must reliably follow rules: in my tests the prompts still mostly produced illegal or losing moves'
+related:
+- chain_of_thought
+- large_language_model
+- case_based_reasoning
+sources:
+  lectures:
+  - file: P556/L18
+    slides: 22-23
+  - file: B551/L11
+    slides: 12,17
+  homework:
+  - file: B551/hw3
+    problem: getting an LLM to play Notakto
+courses:
+- B551
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

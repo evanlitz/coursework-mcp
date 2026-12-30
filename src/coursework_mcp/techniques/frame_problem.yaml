@@ -1,0 +1,28 @@
+id: frame_problem
+name: Frame, qualification and ramification problems
+aliases:
+- frame problem
+- qualification problem
+- ramification problem
+kind: concept
+category: knowledge representation
+solves:
+- I have to write rules saying everything that did NOT change after each action
+- I can never list every condition needed for an action to work or every side effect it has
+- modeling the right level of detail for actions turns into endless special cases
+use_when: designing how actions and their effects are represented
+avoid_when: ''
+related:
+- situation_calculus
+- strips_planning
+sources:
+  lectures:
+  - file: B551/L06
+    slides: 108-111
+  homework: []
+courses:
+- B551
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

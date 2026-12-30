@@ -1,0 +1,33 @@
+id: pca
+name: Principal component analysis
+aliases:
+- PCA
+- principal components
+kind: technique
+category: dimensionality reduction
+solves:
+- too many correlated columns; want a few combined ones that keep most of the information
+- squash data to two dimensions so I can plot it
+- compress the data to save memory and speed up training
+- how many dimensions do I need to keep to retain 95% of the information
+use_when: features are correlated and roughly linear structure
+avoid_when: 'data lies on a twisted surface: use kernel_pca or locally_linear_embedding'
+related:
+- svd
+- kernel_pca
+- curse_of_dimensionality
+sources:
+  lectures:
+  - file: P556/L12
+    slides: 16-24,26-30
+  - file: P556/L02
+    slides: 10-12
+  homework:
+  - file: P556/hw3
+    problem: compressing images of objects
+courses:
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

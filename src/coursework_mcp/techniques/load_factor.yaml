@@ -1,0 +1,24 @@
+id: load_factor
+name: Load factor
+aliases: []
+kind: concept
+category: data structures
+solves:
+- lookups get slower as more items pile up in each slot of my table
+- estimate the average length of the lists hanging off each slot
+use_when: predicting expected lookup cost when collisions are chained
+avoid_when: ''
+related:
+- hash_table
+- chaining
+sources:
+  lectures:
+  - file: B505/L09
+    slides: 7-8
+  homework: []
+courses:
+- B505
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

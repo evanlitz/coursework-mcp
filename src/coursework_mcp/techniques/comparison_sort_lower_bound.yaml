@@ -1,0 +1,26 @@
+id: comparison_sort_lower_bound
+name: Comparison-sort lower bound
+aliases: []
+kind: concept
+category: sorting
+solves:
+- know when no amount of tuning will make an ordering-by-comparisons routine faster than n log n
+- decide whether to exploit the structure of my keys to beat the usual sorting speed limit
+use_when: judging whether a faster sort is possible
+avoid_when: ''
+related:
+- counting_sort
+- radix_sort
+- bucket_sort
+- big_theta_big_omega
+sources:
+  lectures:
+  - file: B505/L08
+    slides: '1'
+  homework: []
+courses:
+- B505
+coverage: mentioned
+evidence: lecture
+known: false
+status: reviewed

@@ -1,0 +1,31 @@
+id: bias_variance_tradeoff
+name: Bias-variance trade-off
+aliases: []
+kind: concept
+category: model selection
+solves:
+- making the model more flexible fixes some errors but makes it jumpy on new data
+- decide whether to simplify the model, add data, or clean noisy sources
+- why does averaging many jittery models give steadier predictions
+use_when: choosing model complexity
+avoid_when: ''
+related:
+- overfitting
+- bagging
+sources:
+  lectures:
+  - file: P556/L06
+    slides: '14'
+  - file: P556/L11
+    slides: '8'
+  homework:
+  - file: P556/hw2
+    problem: predicting the age of abalone
+  - file: P556/hw2
+    problem: classifying rocks
+courses:
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

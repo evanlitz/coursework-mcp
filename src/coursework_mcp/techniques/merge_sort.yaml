@@ -1,0 +1,32 @@
+id: merge_sort
+name: Merge sort
+aliases: []
+kind: technique
+category: sorting
+solves:
+- order millions of records with the same guaranteed speed no matter how the input looks
+- combine two already-ordered lists into one ordered list
+- order records while keeping ties in their original order
+use_when: predictable n log n time and stability matter, and extra memory is available
+avoid_when: 'memory is tight: it is not in place'
+related:
+- quicksort
+- heapsort
+- divide_and_conquer
+- stable_sorting
+- timsort
+sources:
+  lectures:
+  - file: B505/L01
+    slides: '6'
+  - file: B505/L07
+    slides: 11-13
+  homework:
+  - file: B505/hw4
+    problem: how Python's built-in sort works
+courses:
+- B505
+coverage: taught
+evidence: assignment
+known: true
+status: reviewed

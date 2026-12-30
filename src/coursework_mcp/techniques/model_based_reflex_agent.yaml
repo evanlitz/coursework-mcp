@@ -1,0 +1,26 @@
+id: model_based_reflex_agent
+name: Model-based reflex agent
+aliases: []
+kind: technique
+category: agents
+solves:
+- the latest reading alone is not enough, so keep track of the state of the world and pick rules from that
+- keep the program's picture of the world up to date as things change by themselves and through its own actions
+use_when: if-then rules are enough, but they need a remembered state of the world
+avoid_when: 'the program must look ahead at consequences: use goal_based_agent'
+related:
+- reflex_agent
+- goal_based_agent
+sources:
+  lectures:
+  - file: B551/L01
+    slides: 98,100-101,103
+  - file: B551/L02
+    slides: '6'
+  homework: []
+courses:
+- B551
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

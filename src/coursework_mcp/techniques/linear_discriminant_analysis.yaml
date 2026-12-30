@@ -1,0 +1,24 @@
+id: linear_discriminant_analysis
+name: Linear discriminant analysis
+aliases:
+- LDA
+kind: technique
+category: dimensionality reduction
+solves:
+- project labeled data onto the directions that best separate the groups
+- shrink the inputs before a classifier while keeping what tells the categories apart
+use_when: labels are available and you want class-separating axes
+avoid_when: ''
+related:
+- pca
+sources:
+  lectures:
+  - file: P556/L12
+    slides: '38'
+  homework: []
+courses:
+- P556
+coverage: mentioned
+evidence: lecture
+known: false
+status: reviewed

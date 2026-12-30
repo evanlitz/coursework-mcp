@@ -1,0 +1,26 @@
+id: confounding_variable
+name: Confounding variable
+aliases:
+- confounder
+kind: concept
+category: data exploration
+solves:
+- better-quality items look cheaper in the data, which makes no sense
+- a one-column-at-a-time comparison mixes up the effect of two different factors
+- an input seems related to the target only because both depend on something else
+use_when: a simple correlation contradicts domain sense; compare items that are similar on the other factor
+avoid_when: ''
+related:
+- correlation_coefficient
+- multicollinearity
+sources:
+  lectures: []
+  homework:
+  - file: P556/hw1
+    problem: predicting diamond prices
+courses:
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

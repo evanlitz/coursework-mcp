@@ -1,0 +1,28 @@
+id: activation_functions
+name: Activation functions (ReLU, sigmoid, tanh)
+aliases: []
+kind: concept
+category: neural networks
+solves:
+- stacking more layers doesn't make my model any more expressive
+- choose what nonlinearity to put between layers so gradients flow well
+- need outputs bounded between 0 and 1, or unbounded positives
+use_when: designing any neural network layer
+avoid_when: ''
+related:
+- multilayer_perceptron
+- backpropagation
+- logistic_regression
+sources:
+  lectures:
+  - file: P556/L16
+    slides: 5,12-13
+  - file: P556/L17
+    slides: 4-5
+  homework: []
+courses:
+- P556
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

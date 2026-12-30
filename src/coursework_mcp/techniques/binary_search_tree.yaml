@@ -1,0 +1,30 @@
+id: binary_search_tree
+name: Binary search tree
+aliases:
+- BST
+kind: technique
+category: data structures
+solves:
+- keep a changing collection of keys searchable while also being able to list them in order
+- find the next larger key, the minimum or the maximum in a dynamic set
+- insert and delete records without re-sorting everything each time
+use_when: you need ordered operations (min, max, successor) on a set that changes
+avoid_when: 'you need guaranteed fast operations: the cost depends on tree height; use red_black_tree'
+related:
+- red_black_tree
+- tree_traversal
+- binary_search
+- hash_table
+sources:
+  lectures:
+  - file: B505/L10
+    slides: 1,3-4,7-23,24
+  homework:
+  - file: B505/hw5
+    problem: building a red-black tree by hand
+courses:
+- B505
+coverage: taught
+evidence: assignment
+known: true
+status: reviewed

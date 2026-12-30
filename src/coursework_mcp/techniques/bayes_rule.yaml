@@ -1,0 +1,37 @@
+id: bayes_rule
+name: Bayes' rule
+aliases:
+- Bayes' theorem
+kind: concept
+category: probability
+solves:
+- update how likely a cause is after seeing some evidence
+- flip a known chance of the evidence given the cause into the chance of the cause given the evidence
+- a test is 99% accurate but a positive result is still probably wrong because the condition is rare
+- update a prior belief after seeing new data
+use_when: you know how causes produce evidence and need to reason from evidence back to causes
+avoid_when: ''
+related:
+- naive_bayes
+- bayesian_network
+- probability_rules
+- map_estimation
+- expectation_maximization
+sources:
+  lectures:
+  - file: B551/L08
+    slides: 18-19,25-34
+  - file: B551/L09
+    slides: 1-3
+  - file: P556/L14
+    slides: 12-13,29
+  homework:
+  - file: B551/hw3
+    problem: tagging words with their part of speech
+courses:
+- B551
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

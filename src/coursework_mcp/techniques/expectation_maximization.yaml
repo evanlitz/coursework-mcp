@@ -1,0 +1,28 @@
+id: expectation_maximization
+name: Expectation-maximization (EM)
+aliases:
+- EM algorithm
+kind: technique
+category: probability
+solves:
+- fit a model where some variables are never observed, like which group each point came from
+- alternate between guessing hidden assignments and re-estimating parameters until it settles
+use_when: models with latent variables
+avoid_when: 'it can converge to poor solutions: run several random starts'
+related:
+- gaussian_mixture_model
+- k_means
+- maximum_likelihood_estimation
+sources:
+  lectures:
+  - file: P556/L14
+    slides: 2,8-16,19
+  homework:
+  - file: P556/hw3
+    problem: clustering images of objects
+courses:
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

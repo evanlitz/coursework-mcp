@@ -1,0 +1,34 @@
+id: polynomial_regression
+name: Polynomial regression (polynomial features)
+aliases:
+- PolynomialFeatures
+- polynomial features
+kind: technique
+category: regression
+solves:
+- the data clearly curves but I want to keep using a simple straight-line fitter
+- capture interactions between pairs of inputs
+- points that can't be split by a straight line become separable after adding squared inputs
+use_when: mild curvature and few inputs
+avoid_when: 'many inputs or high degree: the number of columns explodes'
+related:
+- linear_regression
+- kernel_trick
+- overfitting
+sources:
+  lectures:
+  - file: P556/L06
+    slides: 3,6-10
+  - file: P556/L09
+    slides: 21,27-29
+  homework:
+  - file: P556/hw1
+    problem: predicting happiness scores
+  - file: P556/hw1
+    problem: predicting diamond prices
+courses:
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

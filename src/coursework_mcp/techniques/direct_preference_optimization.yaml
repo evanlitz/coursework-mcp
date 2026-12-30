@@ -1,0 +1,24 @@
+id: direct_preference_optimization
+name: Direct preference optimization
+aliases:
+- DPO
+kind: technique
+category: generative ai
+solves:
+- tune a text model directly on pairs of preferred and rejected answers
+- training a separate scorer and then running a reinforcement loop is more machinery than I want
+use_when: you have pairs of answers ranked by people
+avoid_when: ''
+related:
+- rlhf
+sources:
+  lectures:
+  - file: B551/L11
+    slides: '27'
+  homework: []
+courses:
+- B551
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

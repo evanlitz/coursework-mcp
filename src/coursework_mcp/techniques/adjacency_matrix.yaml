@@ -1,0 +1,23 @@
+id: adjacency_matrix
+name: Adjacency matrix
+aliases: []
+kind: technique
+category: graphs
+solves:
+- instantly check whether two particular nodes are directly connected
+- represent a dense network as a grid of yes/no connection flags
+use_when: the graph is dense or small
+avoid_when: 'the graph is large and sparse: memory grows with the square of the node count'
+related:
+- adjacency_list
+sources:
+  lectures:
+  - file: B505/L11
+    slides: 11-12
+  homework: []
+courses:
+- B505
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

@@ -1,0 +1,28 @@
+id: unification
+name: Unification
+aliases: []
+kind: technique
+category: logic
+solves:
+- match a rule pattern containing placeholders against stored facts and get back the bindings that make them equal
+- two rules that both use a variable called x end up clashing when applied together
+- a placeholder bound to a structure containing itself sends my matcher into an endless loop
+use_when: rules and facts contain variables that must be matched against each other
+avoid_when: ''
+related:
+- forward_chaining
+- backward_chaining
+- first_order_logic
+sources:
+  lectures:
+  - file: B551/L06
+    slides: 115,119,122
+  homework:
+  - file: B551/hw2
+    problem: answering questions about Camelot from facts and rules
+courses:
+- B551
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

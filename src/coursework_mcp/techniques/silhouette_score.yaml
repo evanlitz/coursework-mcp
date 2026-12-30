@@ -1,0 +1,29 @@
+id: silhouette_score
+name: Silhouette score
+aliases:
+- silhouette coefficient
+kind: metric
+category: clustering
+solves:
+- how well separated are my groups, and is any point in the wrong one
+- compare different numbers of groups more precisely than eyeballing a curve
+use_when: evaluating round, similar-sized groupings
+avoid_when: 'groups are elongated or very different in size: use bic_aic with mixtures'
+related:
+- k_means
+- elbow_method
+sources:
+  lectures:
+  - file: P556/L13
+    slides: 13-16
+  - file: P556/L14
+    slides: '23'
+  homework:
+  - file: P556/hw3
+    problem: clustering images of objects
+courses:
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

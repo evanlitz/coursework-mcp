@@ -1,0 +1,37 @@
+id: ridge_regression
+name: Ridge regression (L2 regularization)
+aliases:
+- Tikhonov regularization
+- L2 penalty
+kind: technique
+category: regularization
+solves:
+- my fitted curve wiggles wildly to hit every training point
+- want to keep weights small so the model does not overreact to noise
+- a good default amount of shrinkage when most inputs are useful
+use_when: a little regularization is almost always preferable; good default
+avoid_when: 'only a few inputs matter: use lasso_regression'
+related:
+- lasso_regression
+- elastic_net
+- overfitting
+- linear_regression
+sources:
+  lectures:
+  - file: P556/L06
+    slides: 15-20,26
+  - file: P556/L07
+    slides: 18-19
+  - file: P556/L08
+    slides: '9'
+  homework:
+  - file: P556/hw1
+    problem: predicting happiness scores
+  - file: P556/hw1
+    problem: predicting diamond prices
+courses:
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

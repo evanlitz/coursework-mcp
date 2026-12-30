@@ -1,0 +1,30 @@
+id: confusion_matrix
+name: Confusion matrix
+aliases: []
+kind: metric
+category: classification metrics
+solves:
+- want to see exactly which categories my classifier mixes up
+- count false alarms versus missed cases separately
+- a single score hides what kind of mistakes the model makes
+use_when: evaluating any classifier in detail
+avoid_when: ''
+related:
+- precision_recall
+- accuracy
+- roc_auc
+sources:
+  lectures:
+  - file: P556/L04
+    slides: 9-11,14
+  homework:
+  - file: P556/hw2
+    problem: predicting the age of abalone
+  - file: P556/hw2
+    problem: classifying rocks
+courses:
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

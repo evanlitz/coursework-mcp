@@ -1,0 +1,29 @@
+id: vision_language_models
+name: Vision-language (and vision-language-action) models
+aliases:
+- VLM
+- VLA
+kind: technique
+category: multimodal
+solves:
+- answer questions about an image in plain text
+- classify a picture using free-text labels
+- turn camera images and an instruction into robot motions
+use_when: tasks mixing images and text, or robotics
+avoid_when: ''
+related:
+- transformer
+- large_language_model
+sources:
+  lectures:
+  - file: P556/L15
+    slides: 6-7
+  - file: P556/L18
+    slides: '25'
+  homework: []
+courses:
+- P556
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

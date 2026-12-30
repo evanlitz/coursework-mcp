@@ -1,0 +1,29 @@
+id: beam_search
+name: Beam search
+aliases:
+- bounded best-first
+kind: technique
+category: search
+solves:
+- the search's to-do list grows until it runs out of memory
+- keep only the k most promising partial answers at each step and throw away the rest
+- generate text that is more likely overall than picking the single top word each time
+use_when: memory is bounded and losing optimality is acceptable
+avoid_when: you need a guaranteed complete or optimal search
+related:
+- a_star
+- large_language_model
+- greedy_best_first_search
+sources:
+  lectures:
+  - file: B551/L03
+    slides: '45'
+  - file: B551/L11
+    slides: 14-15
+  homework: []
+courses:
+- B551
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

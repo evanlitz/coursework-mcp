@@ -1,0 +1,30 @@
+id: counting_sort
+name: Counting sort
+aliases: []
+kind: technique
+category: sorting
+solves:
+- order a huge list of small whole numbers, like ages or scores from 0 to 100, in linear time
+- tally how many of each value occur and use the tallies to place items
+use_when: keys are integers in a small range k = O(n)
+avoid_when: the key range is huge compared with the number of items
+related:
+- radix_sort
+- bucket_sort
+- stable_sorting
+- comparison_sort_lower_bound
+sources:
+  lectures:
+  - file: B505/L08
+    slides: 2-4
+  homework:
+  - file: B505/hw4
+    problem: writing counting sort
+  - file: B505/hw6
+    problem: speeding up Kruskal's when edge weights are small integers
+courses:
+- B505
+coverage: taught
+evidence: assignment
+known: true
+status: reviewed

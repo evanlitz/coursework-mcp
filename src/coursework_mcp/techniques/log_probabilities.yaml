@@ -1,0 +1,30 @@
+id: log_probabilities
+name: Log-space probabilities
+aliases:
+- log probability
+- log-probability
+kind: technique
+category: probability
+solves:
+- multiplying many small chances together rounds down to zero
+- turn long products of likelihoods into sums so scoring is fast and stable
+- a single impossible event makes the logarithm blow up to minus infinity
+use_when: scoring long sequences or many independent factors
+avoid_when: ''
+related:
+- viterbi
+- hidden_markov_model
+- laplace_smoothing
+sources:
+  lectures:
+  - file: B551/L11
+    slides: '15'
+  homework:
+  - file: B551/hw3
+    problem: tagging words with their part of speech
+courses:
+- B551
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

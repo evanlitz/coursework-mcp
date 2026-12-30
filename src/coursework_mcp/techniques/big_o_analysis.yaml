@@ -1,0 +1,42 @@
+id: big_o_analysis
+name: Big-O analysis
+aliases:
+- asymptotic analysis
+- time complexity
+- Big-O notation
+kind: concept
+category: analysis
+solves:
+- predict whether my code will still finish in time when the input grows a thousand times bigger
+- compare two approaches by how fast their running time grows rather than by one benchmark
+- count the work done by nested loops to see why a function is slow
+use_when: estimating how runtime scales with input size; analyze loops inside-out and keep the highest-order term
+avoid_when: 'you need actual running times: big-O is lenient with constant factors'
+related:
+- big_theta_big_omega
+- best_worst_average_case
+- space_complexity
+- recurrence_relations
+sources:
+  lectures:
+  - file: B505/L01
+    slides: 6-8
+  - file: B505/L02
+    slides: 1-22
+  homework:
+  - file: B505/hw1
+    problem: sorting a list from largest to smallest
+  - file: B505/hw1
+    problem: finding where one growth rate overtakes another
+  - file: B505/hw1
+    problem: the largest input that fits a time limit
+  - file: B505/hw1
+    problem: running time of a nested printing loop
+  - file: B505/hw2
+    problem: comparing growth rates in a table
+courses:
+- B505
+coverage: taught
+evidence: assignment
+known: true
+status: reviewed

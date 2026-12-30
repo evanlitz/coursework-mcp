@@ -1,0 +1,25 @@
+id: bucket_sort
+name: Bucket sort
+aliases: []
+kind: technique
+category: sorting
+solves:
+- order lots of values spread evenly over a known range in close to linear time
+- drop values into evenly sized bins, sort each bin, then concatenate
+use_when: values are roughly uniformly distributed over a known interval
+avoid_when: 'values cluster in a few bins: worst case becomes quadratic'
+related:
+- counting_sort
+- radix_sort
+- insertion_sort
+sources:
+  lectures:
+  - file: B505/L08
+    slides: 8-12
+  homework: []
+courses:
+- B505
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

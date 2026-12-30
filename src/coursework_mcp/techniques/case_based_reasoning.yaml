@@ -1,0 +1,29 @@
+id: case_based_reasoning
+name: Case-based reasoning
+aliases:
+- CBR
+kind: technique
+category: reasoning
+solves:
+- solve a new problem by finding the most similar past problem and adapting its solution
+- estimate a house price from comparable recent sales
+- the system should get better by saving each solved problem for next time
+use_when: past solved cases are available and similar problems have similar solutions
+avoid_when: ''
+related:
+- k_nearest_neighbors
+- case_based_planning
+- in_context_learning
+sources:
+  lectures:
+  - file: B551/L07
+    slides: 73-81
+  - file: B551/L10
+    slides: 21-22
+  homework: []
+courses:
+- B551
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

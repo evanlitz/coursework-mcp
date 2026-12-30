@@ -1,0 +1,27 @@
+id: space_complexity
+name: Space complexity analysis
+aliases:
+- space complexity
+kind: concept
+category: analysis
+solves:
+- estimate how much memory my function needs as the input gets longer
+- a recursive version keeps eating memory with every nested call
+use_when: memory, not time, is the constraint
+avoid_when: ''
+related:
+- big_o_analysis
+- in_place_sorting
+sources:
+  lectures:
+  - file: B505/L02
+    slides: 44-47
+  homework:
+  - file: B505/hw2
+    problem: memory used by a list of squares
+courses:
+- B505
+coverage: taught
+evidence: assignment
+known: true
+status: reviewed

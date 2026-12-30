@@ -1,0 +1,28 @@
+id: diffusion_models
+name: Diffusion models
+aliases:
+- DDPM
+kind: technique
+category: generative models
+solves:
+- generate an image from a text prompt
+- turn random static into a finished picture through many small cleanup steps
+- fill in many words of text in parallel instead of one at a time
+use_when: image generation; experimental parallel text generation
+avoid_when: ''
+related:
+- knowledge_distillation
+- large_language_model
+sources:
+  lectures:
+  - file: P556/L15
+    slides: 5,22
+  - file: P556/L18
+    slides: '27'
+  homework: []
+courses:
+- P556
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

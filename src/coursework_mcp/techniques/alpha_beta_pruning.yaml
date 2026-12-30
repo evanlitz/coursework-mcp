@@ -1,0 +1,30 @@
+id: alpha_beta_pruning
+name: Alpha-beta pruning
+aliases:
+- alpha-beta
+- game tree pruning
+kind: technique
+category: games
+solves:
+- my game bot wastes time on branches that can't change its decision
+- look twice as deep in the same time by skipping hopeless moves
+- try the most promising moves first so more of the tree can be skipped
+use_when: using minimax and want the same answer with less work
+avoid_when: 'the branching factor is enormous (like Go): consider monte_carlo_tree_search'
+related:
+- minimax
+- evaluation_function
+- monte_carlo_tree_search
+sources:
+  lectures:
+  - file: B551/L05
+    slides: 23-32,42,40
+  homework:
+  - file: B551/hw1
+    problem: playing the pirate board game Fleet
+courses:
+- B551
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

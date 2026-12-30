@@ -1,0 +1,31 @@
+id: quicksort
+name: Quicksort
+aliases:
+- quick sort
+kind: technique
+category: sorting
+solves:
+- fast in-memory ordering of a big array without allocating a second copy
+- split items into those below and above a chosen value, then handle each side separately
+use_when: average-case speed and in-place sorting matter
+avoid_when: 'input may already be sorted and the pivot is fixed: worst case is quadratic; use randomized_quicksort'
+related:
+- randomized_quicksort
+- merge_sort
+- divide_and_conquer
+- best_worst_average_case
+sources:
+  lectures:
+  - file: B505/L03
+    slides: '10'
+  - file: B505/L07
+    slides: 13-18
+  homework:
+  - file: B505/hw3
+    problem: how random pivots protect quicksort
+courses:
+- B505
+coverage: taught
+evidence: assignment
+known: true
+status: reviewed

@@ -1,0 +1,26 @@
+id: map_estimation
+name: Maximum a posteriori estimation
+aliases:
+- MAP
+kind: concept
+category: probability
+solves:
+- I have a prior belief about the parameters and want the estimate to respect it
+- keep parameter estimates from going extreme when data is scarce
+use_when: a sensible prior exists
+avoid_when: 'no prior knowledge: use maximum_likelihood_estimation'
+related:
+- maximum_likelihood_estimation
+- bayes_rule
+- ridge_regression
+sources:
+  lectures:
+  - file: P556/L14
+    slides: '29'
+  homework: []
+courses:
+- P556
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

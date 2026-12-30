@@ -1,0 +1,26 @@
+id: clustering_preprocessing
+name: Clustering as a preprocessing step
+aliases:
+- cluster-distance features
+kind: technique
+category: clustering
+solves:
+- replace raw inputs with distances to group centers to help a downstream classifier
+- cut the number of input dimensions before training a supervised model
+use_when: a supervised model may benefit from group-membership features
+avoid_when: ''
+related:
+- k_means
+- grid_search
+- logistic_regression
+sources:
+  lectures:
+  - file: P556/L13
+    slides: 4,22-27
+  homework: []
+courses:
+- P556
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

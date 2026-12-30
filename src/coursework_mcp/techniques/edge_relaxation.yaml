@@ -1,0 +1,29 @@
+id: edge_relaxation
+name: Edge relaxation
+aliases:
+- relax
+- relaxation
+kind: technique
+category: graphs
+solves:
+- update my best known distance to a node whenever going through a neighbor turns out cheaper
+- keep a running best-cost estimate and predecessor for each destination
+use_when: building any shortest-path routine
+avoid_when: ''
+related:
+- bellman_ford
+- dijkstra
+- dag_shortest_paths
+sources:
+  lectures:
+  - file: B505/L13
+    slides: 5-7
+  homework:
+  - file: B505/hw6
+    problem: writing Bellman-Ford
+courses:
+- B505
+coverage: taught
+evidence: assignment
+known: true
+status: reviewed

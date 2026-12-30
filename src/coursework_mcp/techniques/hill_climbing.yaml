@@ -1,0 +1,30 @@
+id: hill_climbing
+name: Hill climbing
+aliases:
+- steepest descent search
+kind: technique
+category: optimization
+solves:
+- improve a schedule or layout by repeatedly making the single change that helps most
+- only the final configuration matters and keeping a whole search tree is too costly
+- my optimizer stops at a spot that is better than its neighbors but not the best overall
+- rerun the optimizer from many random starting points because single runs get stuck
+use_when: path doesn't matter, memory is tight, and a good-enough answer is fine
+avoid_when: 'the landscape has many local peaks or flat areas: use simulated_annealing, or restart from random points'
+related:
+- simulated_annealing
+- gradient_descent
+- greedy_best_first_search
+sources:
+  lectures:
+  - file: B551/L04
+    slides: 6-22,21
+  homework:
+  - file: B551/hw1
+    problem: putting students into teams
+courses:
+- B551
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

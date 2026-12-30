@@ -1,0 +1,31 @@
+id: master_theorem
+name: Master theorem
+aliases:
+- master method
+kind: concept
+category: analysis
+solves:
+- get the growth rate of a split-into-equal-parts recursive function without unrolling it by hand
+- quickly bound code that does some work and then recurses on a fixed fraction of the input
+use_when: the recurrence has the form T(n) = aT(n/b) + f(n)
+avoid_when: 'the recurrence does not have the form aT(n/b) + f(n): use recursion_tree_method or substitution_method'
+related:
+- recurrence_relations
+- recursion_tree_method
+- substitution_method
+- divide_and_conquer
+sources:
+  lectures:
+  - file: B505/L07
+    slides: 15,26
+  homework:
+  - file: B505/hw3
+    problem: solving recurrences with the master method
+  - file: B505/hw3
+    problem: solving recurrences by guessing, then checking
+courses:
+- B505
+coverage: taught
+evidence: assignment
+known: true
+status: reviewed

@@ -1,0 +1,37 @@
+id: chain_of_thought
+name: Chain-of-thought reasoning
+aliases:
+- Chain-of-thought prompting
+- CoT
+kind: technique
+category: generative ai
+solves:
+- the model gets multi-step problems wrong when forced to answer in one shot
+- the model blurts a wrong quick answer on multi-step word problems
+- have the model write out intermediate steps so it can keep track of state
+- get better reasoning by having the model write out intermediate steps
+use_when: tasks need several reasoning steps
+avoid_when: 'the model must explore and backtrack between alternatives: use tree_of_thoughts'
+related:
+- tree_of_thoughts
+- in_context_learning
+- large_language_model
+- rlvr
+sources:
+  lectures:
+  - file: B551/L11
+    slides: 17,19,18
+  - file: P556/L15
+    slides: '11'
+  - file: P556/L18
+    slides: '24'
+  homework:
+  - file: B551/hw3
+    problem: getting an LLM to play Notakto
+courses:
+- B551
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

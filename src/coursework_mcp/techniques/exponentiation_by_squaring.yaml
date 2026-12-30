@@ -1,0 +1,23 @@
+id: exponentiation_by_squaring
+name: Exponentiation by repeated squaring
+aliases: []
+kind: technique
+category: numeric
+solves:
+- raise a number to a huge power without multiplying it by itself n times
+- compute x to the n in a number of steps that grows with the number of digits of n
+use_when: computing large integer powers
+avoid_when: ''
+related:
+- big_o_analysis
+sources:
+  lectures:
+  - file: B505/L02
+    slides: 2,23
+  homework: []
+courses:
+- B505
+coverage: mentioned
+evidence: lecture
+known: false
+status: reviewed

@@ -1,0 +1,36 @@
+id: breadth_first_search
+name: Breadth-first search
+aliases:
+- BFS
+kind: technique
+category: graphs
+solves:
+- find the fewest hops from one node to every other reachable node
+- find the solution with the fewest steps when every move counts the same
+- explore a network level by level outward from a starting point
+- explore everything one hop away, then two hops, and so on
+use_when: edges are unweighted, or you want shortest paths by hop count
+avoid_when: 'edges have different costs and none are negative: use dijkstra'
+related:
+- depth_first_search
+- adjacency_list
+- dijkstra
+- iterative_deepening
+sources:
+  lectures:
+  - file: B505/L11
+    slides: 13-18
+  - file: B551/L02
+    slides: 42-45
+  - file: B505/L13
+    slides: 16,19
+  homework:
+  - file: B551/hw2
+    problem: robot planning with a key and locked doors
+courses:
+- B505
+- B551
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

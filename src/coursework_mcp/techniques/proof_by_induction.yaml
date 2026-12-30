@@ -1,0 +1,28 @@
+id: proof_by_induction
+name: Proof by induction
+aliases:
+- mathematical induction
+kind: concept
+category: analysis
+solves:
+- convince myself a recursive function is right for every input size, not just the cases I tested
+- show a formula or loop result holds for all n by checking a starting case and one step forward
+use_when: the claim is about all sizes n and size n+1 can be built from size n
+avoid_when: 'you need to discover what is true rather than prove a stated claim: induction cannot find new theorems'
+related:
+- recurrence_relations
+- big_o_analysis
+- substitution_method
+sources:
+  lectures:
+  - file: B505/L00
+    slides: 1-8
+  homework:
+  - file: B505/hw2
+    problem: proving a recurrence is linear
+courses:
+- B505
+coverage: taught
+evidence: assignment
+known: true
+status: reviewed

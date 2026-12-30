@@ -1,0 +1,27 @@
+id: selection_sort
+name: Selection sort
+aliases: []
+kind: technique
+category: sorting
+solves:
+- order a small list using almost no extra memory and very simple code
+- repeatedly pull the smallest remaining item to the front
+use_when: tiny inputs and minimal swaps matter more than speed
+avoid_when: equal items must keep their order (not stable), or inputs are large
+related:
+- insertion_sort
+- bubble_sort
+- stable_sorting
+sources:
+  lectures:
+  - file: B505/L07
+    slides: 5-7
+  homework:
+  - file: B505/hw1
+    problem: sorting a list from largest to smallest
+courses:
+- B505
+coverage: taught
+evidence: assignment
+known: true
+status: reviewed

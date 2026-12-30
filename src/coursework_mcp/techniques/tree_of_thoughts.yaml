@@ -1,0 +1,27 @@
+id: tree_of_thoughts
+name: Tree of Thoughts
+aliases:
+- ToT
+kind: technique
+category: generative ai
+solves:
+- the model commits to a bad first step and can never back up
+- explore several partial solutions, score each, and drop the dead ends
+use_when: puzzles or plans where exploring alternatives pays off
+avoid_when: ''
+related:
+- chain_of_thought
+- breadth_first_search
+- depth_first_search
+- beam_search
+sources:
+  lectures:
+  - file: B551/L11
+    slides: '18'
+  homework: []
+courses:
+- B551
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

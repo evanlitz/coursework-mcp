@@ -1,0 +1,28 @@
+id: state_space_models
+name: State space models (Mamba)
+aliases:
+- SSM
+- Mamba
+kind: technique
+category: nlp
+solves:
+- long inputs keep getting slower because each new token looks back at all the earlier ones
+- keep a fixed-size running summary of a very long sequence
+use_when: very long sequences where memory must stay constant
+avoid_when: details from far back must be recalled exactly
+related:
+- transformer
+- self_attention
+sources:
+  lectures:
+  - file: P556/L15
+    slides: '23'
+  - file: P556/L18
+    slides: 28-29
+  homework: []
+courses:
+- P556
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

@@ -1,0 +1,27 @@
+id: dp_solution_reconstruction
+name: Reconstructing the optimal solution from a choice table
+aliases:
+- constructing an optimal solution
+kind: technique
+category: dynamic programming
+solves:
+- I know the best total score but not which choices produced it
+- record the winning decision at each step so I can walk back and rebuild the actual plan
+use_when: you need the chosen steps, not just the optimal value
+avoid_when: ''
+related:
+- dynamic_programming
+- matrix_chain_multiplication
+sources:
+  lectures:
+  - file: B505/L05
+    slides: 10,14-15
+  homework:
+  - file: B505/hw3
+    problem: cheapest order to multiply six matrices
+courses:
+- B505
+coverage: taught
+evidence: assignment
+known: true
+status: reviewed

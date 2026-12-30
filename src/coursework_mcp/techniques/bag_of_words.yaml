@@ -1,0 +1,26 @@
+id: bag_of_words
+name: Bag of words
+aliases: []
+kind: technique
+category: text
+solves:
+- turn a document into counts of the words it contains so a model can use it
+- ignore word order to get a simple text representation
+use_when: word presence matters more than order
+avoid_when: 'order changes meaning (''Ann paid Bob'' vs ''Bob paid Ann''): see transformer'
+related:
+- naive_bayes
+- markov_chain
+sources:
+  lectures:
+  - file: B551/L08
+    slides: 40-41,48
+  - file: B551/L11
+    slides: '9'
+  homework: []
+courses:
+- B551
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

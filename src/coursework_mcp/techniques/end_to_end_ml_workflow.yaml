@@ -1,0 +1,32 @@
+id: end_to_end_ml_workflow
+name: End-to-end machine learning project workflow
+aliases: []
+kind: concept
+category: ml workflow
+solves:
+- I have a prediction goal and a pile of data and don't know what order to do things in
+- need a checklist from framing the problem through launching and monitoring the model
+- unsure whether my task is predicting a number, picking a category, or something else
+use_when: starting a new modeling project from scratch
+avoid_when: ''
+related:
+- train_test_split
+- mean_squared_error
+- feature_scaling
+sources:
+  lectures:
+  - file: P556/L03
+    slides: 5,8-9
+  - file: P556/L02
+    slides: '17'
+  homework:
+  - file: P556/hw1
+    problem: predicting diamond prices
+  - file: P556/hw1
+    problem: predicting happiness scores
+courses:
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

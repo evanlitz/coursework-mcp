@@ -1,0 +1,25 @@
+id: activity_selection
+name: Activity selection (earliest finish time first)
+aliases:
+- activity selection problem
+kind: technique
+category: scheduling
+solves:
+- accept the most bookings for one tennis court without any two clashing
+- pick the largest set of jobs a single server can run when each has a fixed start and end time
+use_when: all jobs have equal value and you want to maximize their count
+avoid_when: ''
+related:
+- greedy_algorithm
+- dynamic_programming
+sources:
+  lectures:
+  - file: B505/L06
+    slides: 2-11
+  homework: []
+courses:
+- B505
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

@@ -1,0 +1,29 @@
+id: multilabel_classification
+name: Multilabel classification
+aliases: []
+kind: technique
+category: classification
+solves:
+- one photo can contain several people and I need a yes/no tag for each
+- each item can belong to several categories at once, not just one
+use_when: labels are not mutually exclusive
+avoid_when: 'exactly one label per item: use softmax_regression'
+related:
+- k_nearest_neighbors
+- multilayer_perceptron
+- softmax_regression
+sources:
+  lectures:
+  - file: P556/L04
+    slides: '25'
+  - file: P556/L08
+    slides: '5'
+  - file: P556/L17
+    slides: '5'
+  homework: []
+courses:
+- P556
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

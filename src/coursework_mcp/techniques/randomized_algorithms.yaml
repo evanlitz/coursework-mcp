@@ -1,0 +1,33 @@
+id: randomized_algorithms
+name: Randomized algorithms
+aliases:
+- randomization
+kind: technique
+category: design paradigms
+solves:
+- an adversary or unlucky input order keeps triggering my slowest behavior
+- shuffle the input first so performance no longer depends on how the data arrives
+use_when: worst case comes from specific input orders you cannot control
+avoid_when: ''
+related:
+- randomized_quicksort
+- probabilistic_analysis
+- universal_hashing
+- randomized_select
+sources:
+  lectures:
+  - file: B505/L03
+    slides: 1,6,10
+  - file: B505/L07
+    slides: '19'
+  homework:
+  - file: B505/hw3
+    problem: how random pivots protect quicksort
+  - file: B505/hw4
+    problem: finding the k-th smallest number
+courses:
+- B505
+coverage: taught
+evidence: assignment
+known: true
+status: reviewed

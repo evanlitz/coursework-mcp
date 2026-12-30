@@ -1,0 +1,41 @@
+id: greedy_algorithm
+name: Greedy algorithms
+aliases:
+- Greedy construction
+kind: technique
+category: design paradigms
+solves:
+- make the locally best pick at each step and never revisit it, if that still gives the best overall result
+- need a decent grouping or schedule fast before trying anything smarter
+- a full search over all combinations is too slow and one obvious choice at each step seems safe
+- build a solution by repeatedly taking whichever piece saves the most right now
+use_when: the problem has optimal substructure and a provably safe local choice
+avoid_when: 'a local choice can block a better overall answer: use dynamic_programming'
+related:
+- dynamic_programming
+- optimal_substructure
+- activity_selection
+- huffman_coding
+- kruskal
+- prim
+- greedy_coin_change
+- hill_climbing
+- anytime_algorithm
+sources:
+  lectures:
+  - file: B505/L06
+    slides: 1,8,11,20,22
+  - file: B505/L12
+    slides: '7'
+  homework:
+  - file: B505/hw4
+    problem: making change with the fewest coins
+  - file: B551/hw1
+    problem: putting students into teams
+courses:
+- B505
+- B551
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

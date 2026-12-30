@@ -1,0 +1,37 @@
+id: linear_regression
+name: Linear regression
+aliases:
+- ordinary least squares
+- LinearRegression
+kind: technique
+category: regression
+solves:
+- predict a number like a house price from a weighted sum of inputs
+- estimate how much the outcome moves when one input goes up
+- need a simple, fast baseline for a numeric prediction
+use_when: the relationship is roughly straight-line
+avoid_when: 'the relationship is curved: use polynomial_regression or trees'
+related:
+- normal_equation
+- gradient_descent
+- ridge_regression
+- polynomial_regression
+sources:
+  lectures:
+  - file: P556/L02
+    slides: 21-26
+  - file: P556/L05
+    slides: 4-6,11-15
+  - file: P556/L06
+    slides: '3'
+  homework:
+  - file: P556/hw1
+    problem: predicting happiness scores
+  - file: P556/hw1
+    problem: predicting diamond prices
+courses:
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

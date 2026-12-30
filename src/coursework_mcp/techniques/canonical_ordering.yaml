@@ -1,0 +1,28 @@
+id: canonical_ordering
+name: Duplicate-free generation by canonical ordering
+aliases: []
+kind: technique
+category: search
+solves:
+- my search keeps producing the same combination in different orders and wastes time
+- only extend a partial selection with items that come after the last one picked
+- always start the next group with the first person not yet placed so each split is built exactly one way
+use_when: the order in which pieces are chosen doesn't matter to the final answer
+avoid_when: ''
+related:
+- constraint_satisfaction_search
+- graph_search
+- dynamic_programming
+sources:
+  lectures: []
+  homework:
+  - file: B551/hw0
+    problem: placing garden gnomes that can't see each other
+  - file: B551/hw1
+    problem: putting students into teams
+courses:
+- B551
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

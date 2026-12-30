@@ -1,0 +1,31 @@
+id: divide_and_conquer
+name: Divide and conquer
+aliases: []
+kind: technique
+category: design paradigms
+solves:
+- split a big job into independent halves, solve each recursively, then combine the results
+- a problem that is easy on small pieces and whose partial answers can be stitched together
+use_when: subproblems do not overlap
+avoid_when: 'the same subproblems repeat: use dynamic_programming'
+related:
+- merge_sort
+- quicksort
+- recurrence_relations
+- master_theorem
+- dynamic_programming
+sources:
+  lectures:
+  - file: B505/L04
+    slides: 1,12
+  - file: B505/L07
+    slides: '13'
+  homework:
+  - file: B505/hw2
+    problem: recursion tree for a three-way split
+courses:
+- B505
+coverage: taught
+evidence: assignment
+known: true
+status: reviewed

@@ -1,0 +1,26 @@
+id: gradient_boosting
+name: Gradient boosting
+aliases:
+- GradientBoostingRegressor
+kind: technique
+category: ensembles
+solves:
+- each new small model should fix the leftover errors of the ones before it
+- add predictors one at a time until a validation check says stop
+use_when: tabular prediction where accuracy matters
+avoid_when: 'trees keep being added without early_stopping: too many overfit'
+related:
+- adaboost
+- early_stopping
+- decision_tree
+sources:
+  lectures:
+  - file: P556/L11
+    slides: 15,17-21
+  homework: []
+courses:
+- P556
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

@@ -1,0 +1,30 @@
+id: evaluation_function
+name: Depth-limited search with an evaluation function
+aliases:
+- evaluation function
+- static evaluation
+kind: technique
+category: games
+solves:
+- the game is far too long to search to the end, so stop early and score the position
+- turn knowledge about good board positions into a number the search can use
+- my bot makes a move that merely delays a disaster just past how far it looks
+use_when: the game tree is too deep to search to the end within the time limit
+avoid_when: 'positions are hard to score by features: consider monte_carlo_tree_search'
+related:
+- minimax
+- alpha_beta_pruning
+- iterative_deepening
+sources:
+  lectures:
+  - file: B551/L05
+    slides: 33-39,41,40
+  homework:
+  - file: B551/hw1
+    problem: playing the pirate board game Fleet
+courses:
+- B551
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

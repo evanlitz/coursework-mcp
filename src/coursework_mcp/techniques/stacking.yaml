@@ -1,0 +1,29 @@
+id: stacking
+name: Stacking (blending)
+aliases:
+- blending
+kind: technique
+category: ensembles
+solves:
+- instead of a simple vote, train a model to learn how to combine other models' outputs
+- several predictors disagree and I want a learned way to weigh them
+use_when: you have several strong diverse models and a held-out set
+avoid_when: little data to spare for a hold-out
+related:
+- voting_classifier
+- train_test_split
+sources:
+  lectures:
+  - file: P556/L11
+    slides: 22-25
+  homework:
+  - file: P556/hw2
+    problem: classifying rocks
+  - file: P556/hw2
+    problem: predicting the age of abalone
+courses:
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

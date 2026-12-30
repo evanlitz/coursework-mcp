@@ -1,0 +1,41 @@
+id: feature_scaling
+name: Feature scaling (standardization, min-max)
+aliases:
+- standardization
+- min-max scaling
+- normalization
+- z-score
+- StandardScaler
+kind: technique
+category: data preparation
+solves:
+- inputs are on wildly different ranges, like income in thousands next to age in years
+- training crawls or the distance-based model is dominated by one big-valued column
+- need all values squeezed between 0 and 1, or centered around zero
+use_when: before gradient descent, margin classifiers, k-means or any distance-based method
+avoid_when: tree models, which do not need it
+related:
+- gradient_descent
+- support_vector_machine
+- k_means
+sources:
+  lectures:
+  - file: P556/L03
+    slides: 22-27
+  - file: P556/L05
+    slides: '23'
+  - file: P556/L09
+    slides: '10'
+  - file: P556/L13
+    slides: '17'
+  homework:
+  - file: P556/hw1
+    problem: predicting happiness scores
+  - file: P556/hw2
+    problem: classifying rocks
+courses:
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

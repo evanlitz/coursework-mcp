@@ -1,0 +1,26 @@
+id: kernel_pca
+name: Kernel PCA
+aliases:
+- kPCA
+kind: technique
+category: dimensionality reduction
+solves:
+- shrink the number of dimensions when the structure is curved, not flat
+- unfold nonlinear patterns before plotting or clustering
+use_when: nonlinear structure in moderate-sized data
+avoid_when: ''
+related:
+- pca
+- kernel_trick
+- locally_linear_embedding
+sources:
+  lectures:
+  - file: P556/L12
+    slides: '31'
+  homework: []
+courses:
+- P556
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

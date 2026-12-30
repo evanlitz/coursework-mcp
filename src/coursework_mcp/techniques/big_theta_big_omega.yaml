@@ -1,0 +1,31 @@
+id: big_theta_big_omega
+name: Big-Theta and Big-Omega bounds
+aliases:
+- Θ-notation
+- Ω-notation
+kind: concept
+category: analysis
+solves:
+- say precisely how fast something grows instead of just giving a loose ceiling
+- state the minimum amount of work any run of my code must do
+- avoid overstating that one approach is always faster just because its upper limit is smaller
+use_when: you need a tight or lower bound, not only an upper bound
+avoid_when: ''
+related:
+- big_o_analysis
+- best_worst_average_case
+sources:
+  lectures:
+  - file: B505/L02
+    slides: 33-43
+  homework:
+  - file: B505/hw2
+    problem: comparing growth rates in a table
+  - file: B505/hw2
+    problem: proving little-o and little-omega never overlap
+courses:
+- B505
+coverage: taught
+evidence: assignment
+known: true
+status: reviewed

@@ -1,0 +1,25 @@
+id: universal_hashing
+name: Random choice from a family of hash functions
+aliases: []
+kind: technique
+category: data structures
+solves:
+- don't want my table's speed to depend on one fixed key-to-slot function
+- keep lookups fast on average no matter which keys turn up
+use_when: good average speed is enough, and a slow lookup now and then is acceptable
+avoid_when: ''
+related:
+- hash_table
+- randomized_algorithms
+- multiplication_hashing
+sources:
+  lectures:
+  - file: B505/L09
+    slides: 11-12
+  homework: []
+courses:
+- B505
+coverage: mentioned
+evidence: lecture
+known: false
+status: reviewed

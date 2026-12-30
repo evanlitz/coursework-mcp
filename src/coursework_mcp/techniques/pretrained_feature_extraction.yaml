@@ -1,0 +1,26 @@
+id: pretrained_feature_extraction
+name: Pretrained network as a feature extractor
+aliases: []
+kind: technique
+category: neural networks
+solves:
+- raw pixel values group pictures by layout instead of by what object is in them
+- reuse a network already trained to recognize objects to get better inputs for my own image task
+use_when: grouping images by object shape matters more than pixel layout, and the shapes are clear
+avoid_when: the cues the pretrained model relies on are missing, e.g. heavily blurred images
+related:
+- k_means
+- pca
+- pretraining_finetuning
+- multilayer_perceptron
+sources:
+  lectures: []
+  homework:
+  - file: P556/hw3
+    problem: clustering images of objects
+courses:
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

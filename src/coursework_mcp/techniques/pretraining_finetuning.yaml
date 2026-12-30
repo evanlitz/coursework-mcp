@@ -1,0 +1,33 @@
+id: pretraining_finetuning
+name: Pretraining, fine-tuning and instruction tuning
+aliases:
+- pretraining
+- posttraining
+- supervised fine-tuning
+- Instruction tuning
+kind: technique
+category: llms
+solves:
+- reuse a model trained on huge general data and adapt it to my task with far less data
+- a raw text-continuation model rambles instead of answering
+- turn a text-continuation model into an assistant that follows requests and matches what people prefer
+use_when: a large general model exists and task data is limited
+avoid_when: 'the goal is to add new facts, because this mostly shapes how the model responds: use retrieval_augmented_generation'
+related:
+- lora
+- large_language_model
+sources:
+  lectures:
+  - file: P556/L15
+    slides: 2,8-9
+  - file: P556/L18
+    slides: 21,23
+  homework:
+  - file: P556/hw3
+    problem: fine-tuning a chatbot on lecture questions
+courses:
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

@@ -1,0 +1,33 @@
+id: binary_heap
+name: Binary heap
+aliases:
+- max-heap
+- min-heap
+- heap
+kind: technique
+category: data structures
+solves:
+- always be able to grab the largest (or smallest) item quickly while items keep being added
+- store a nearly complete tree in a plain array using index arithmetic for parent and children
+- turn an unordered array into a structure with the top item at the front in linear time
+use_when: you repeatedly need the current max or min
+avoid_when: ''
+related:
+- priority_queue
+- heapsort
+- huffman_coding
+- dijkstra
+- prim
+sources:
+  lectures:
+  - file: B505/L07
+    slides: 20-28
+  - file: B505/L10
+    slides: '2'
+  homework: []
+courses:
+- B505
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

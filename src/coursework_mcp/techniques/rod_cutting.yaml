@@ -1,0 +1,25 @@
+id: rod_cutting
+name: Rod cutting problem
+aliases: []
+kind: technique
+category: dynamic programming
+solves:
+- split a resource into pieces of different sizes to get the most total value from a price list
+- decide where to cut a length of material so the pieces sell for the most
+use_when: pieces have integer sizes and known values, and cutting is free
+avoid_when: ''
+related:
+- dynamic_programming
+- memoization
+- bottom_up_tabulation
+sources:
+  lectures:
+  - file: B505/L04
+    slides: 3-11,13-17
+  homework: []
+courses:
+- B505
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

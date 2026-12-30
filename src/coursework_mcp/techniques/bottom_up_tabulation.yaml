@@ -1,0 +1,31 @@
+id: bottom_up_tabulation
+name: Bottom-up dynamic programming (tabulation)
+aliases:
+- bottom-up approach
+kind: technique
+category: design paradigms
+solves:
+- fill in a table of answers from the smallest case upward so each one is ready when needed
+- avoid deep recursion while still reusing answers to smaller cases
+use_when: every subproblem will be needed and a simple order from small to large exists
+avoid_when: ''
+related:
+- dynamic_programming
+- memoization
+sources:
+  lectures:
+  - file: B505/L04
+    slides: 12-14,17
+  - file: B505/L05
+    slides: 11-12
+  homework:
+  - file: B505/hw3
+    problem: cheapest order to multiply six matrices
+  - file: B505/hw3
+    problem: counting ways to hop across a row of circles
+courses:
+- B505
+coverage: taught
+evidence: assignment
+known: true
+status: reviewed

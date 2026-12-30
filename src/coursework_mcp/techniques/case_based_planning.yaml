@@ -1,0 +1,25 @@
+id: case_based_planning
+name: Case-based planning with failure repair
+aliases: []
+kind: technique
+category: planning
+solves:
+- build a new recipe or plan by adapting a stored one instead of planning from scratch
+- when a plan fails, explain why, repair it, and remember to avoid that failure next time
+- planning from scratch is too slow and I have a library of past plans
+use_when: a library of past plans exists and full domain knowledge for planning from scratch does not
+avoid_when: ''
+related:
+- case_based_reasoning
+- partial_order_planning
+sources:
+  lectures:
+  - file: B551/L07
+    slides: 77-104
+  homework: []
+courses:
+- B551
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

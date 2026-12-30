@@ -1,0 +1,32 @@
+id: support_vector_machine
+name: Support vector machine (large-margin classifier)
+aliases:
+- SVM
+- LinearSVC
+kind: technique
+category: classification
+solves:
+- separate two groups with the widest possible gap so new points are less likely to land on the wrong side
+- a few outliers make a perfectly strict boundary impossible or fragile
+- sort items into two groups when I only have a few thousand examples and the boundary is curved
+- predict a number while ignoring errors smaller than a tolerance band
+use_when: small to medium datasets; scale features first
+avoid_when: 'hundreds of thousands of rows with a nonlinear kernel: too slow'
+related:
+- kernel_trick
+- feature_scaling
+sources:
+  lectures:
+  - file: P556/L09
+    slides: 3-17,26,39-43
+  homework:
+  - file: P556/hw2
+    problem: classifying rocks
+  - file: P556/hw2
+    problem: predicting the age of abalone
+courses:
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

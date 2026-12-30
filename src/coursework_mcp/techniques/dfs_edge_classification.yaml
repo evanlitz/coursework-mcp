@@ -1,0 +1,29 @@
+id: dfs_edge_classification
+name: Edge classification from depth-first search
+aliases: []
+kind: concept
+category: graphs
+solves:
+- detect whether my task dependency graph has a loop in it
+- tell which links in a network point back to something still being explored versus to a finished side branch
+- use the enter and exit times of a walk through the graph to reason about ancestor relationships
+use_when: after a DFS, to detect cycles (back edges) or reason about graph structure via discovery/finish times
+avoid_when: ''
+related:
+- depth_first_search
+- topological_sort
+- strongly_connected_components
+- directed_acyclic_graph
+sources:
+  lectures:
+  - file: B505/L11
+    slides: '22'
+  homework:
+  - file: B505/hw5
+    problem: telling graph edges apart by visit times
+courses:
+- B505
+coverage: taught
+evidence: assignment
+known: true
+status: reviewed

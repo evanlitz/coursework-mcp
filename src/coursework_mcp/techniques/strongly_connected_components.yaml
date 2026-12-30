@@ -1,0 +1,25 @@
+id: strongly_connected_components
+name: Strongly connected components
+aliases: []
+kind: technique
+category: graphs
+solves:
+- split a one-way street map into zones where you can drive from any corner to any other and back
+- split a one-way network into groups where every member can get to every other member and back
+use_when: you need mutual-reachability groups in a directed graph
+avoid_when: ''
+related:
+- depth_first_search
+sources:
+  lectures:
+  - file: B505/L11
+    slides: 27-33
+  homework:
+  - file: B505/hw5
+    problem: finding strongly connected components
+courses:
+- B505
+coverage: taught
+evidence: assignment
+known: true
+status: reviewed

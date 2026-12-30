@@ -1,0 +1,27 @@
+id: propositional_logic
+name: Propositional logic
+aliases:
+- PL
+kind: technique
+category: logic
+solves:
+- encode yes/no facts and rules like 'if the door is open then the alarm is on' so a program can reason with them
+- check what must be true given a set of true/false statements
+use_when: the domain is small and fixed and every fact is a true/false statement
+avoid_when: 'you need general rules over many objects: use first_order_logic'
+related:
+- first_order_logic
+- model_checking
+- resolution
+- logical_inference_rules
+sources:
+  lectures:
+  - file: B551/L06
+    slides: 44-55,58-62,81-82
+  homework: []
+courses:
+- B551
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

@@ -1,0 +1,34 @@
+id: model_context_protocol
+name: Model Context Protocol
+aliases:
+- MCP
+kind: technique
+category: llms
+solves:
+- connect several AI apps to the same tools without a separate integration for each pair
+- connect an AI assistant to my tools and data through one standard interface
+- expose my tool or data source once so any assistant app can call it
+- avoid writing a custom integration for every tool an agent needs
+use_when: connecting tools or data to AI applications
+avoid_when: ''
+related:
+- llm_agents
+- retrieval_augmented_generation
+sources:
+  lectures:
+  - file: P556/L15
+    slides: '21'
+  - file: P556/L18
+    slides: '26'
+  - file: B551/L11
+    slides: '22'
+  homework:
+  - file: P556/hw3
+    problem: MCP server for lecture slides
+courses:
+- B551
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

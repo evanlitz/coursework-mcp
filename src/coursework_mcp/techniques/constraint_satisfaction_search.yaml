@@ -1,0 +1,32 @@
+id: constraint_satisfaction_search
+name: Constraint satisfaction by backtracking search
+aliases:
+- constraint satisfaction
+kind: technique
+category: search
+solves:
+- place items on a grid so that no two of them conflict with each other
+- split jobs across two machines so neither is over capacity and the loads stay close
+- any arrangement that satisfies all the rules is fine, I don't need the best one
+- cut off a partial assignment early when it can no longer possibly meet the target
+use_when: you need any assignment that satisfies hard rules and can prune partial assignments that already fail
+avoid_when: ''
+related:
+- depth_first_search
+- search_problem_formulation
+- canonical_ordering
+sources:
+  lectures:
+  - file: B551/L04
+    slides: '9'
+  homework:
+  - file: B551/hw0
+    problem: balancing services across two servers
+  - file: B551/hw0
+    problem: placing garden gnomes that can't see each other
+courses:
+- B551
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

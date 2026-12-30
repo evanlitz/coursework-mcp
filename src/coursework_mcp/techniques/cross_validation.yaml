@@ -1,0 +1,33 @@
+id: cross_validation
+name: K-fold cross-validation
+aliases:
+- cross_val_score
+- cross_val_predict
+kind: technique
+category: evaluation
+solves:
+- one train/test split gives a noisy score and I want a steadier estimate
+- want predictions for every training row from a model that never saw that row
+- compare models fairly when data is limited
+use_when: datasets small enough to train several times
+avoid_when: 'time or computing power is short: it trains the model once per fold'
+related:
+- train_test_split
+- grid_search
+sources:
+  lectures:
+  - file: P556/L04
+    slides: 6,9
+  - file: P556/L17
+    slides: '20'
+  - file: P556/L09
+    slides: '38'
+  homework:
+  - file: P556/hw1
+    problem: predicting happiness scores
+courses:
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

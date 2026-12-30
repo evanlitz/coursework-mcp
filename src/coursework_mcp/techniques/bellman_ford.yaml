@@ -1,0 +1,28 @@
+id: bellman_ford
+name: Bellman-Ford algorithm
+aliases:
+- Bellman-Ford
+kind: technique
+category: graphs
+solves:
+- cheapest routes from one start when some steps give you credit instead of costing
+- detect a loop that keeps lowering the total cost forever, making the best route undefined
+use_when: edge weights can be negative
+avoid_when: 'all weights are non-negative: dijkstra is faster'
+related:
+- dijkstra
+- dag_shortest_paths
+- edge_relaxation
+sources:
+  lectures:
+  - file: B505/L13
+    slides: 1-4,8-12,19
+  homework:
+  - file: B505/hw6
+    problem: writing Bellman-Ford
+courses:
+- B505
+coverage: taught
+evidence: assignment
+known: true
+status: reviewed

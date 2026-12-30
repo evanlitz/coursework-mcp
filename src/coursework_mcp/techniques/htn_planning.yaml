@@ -1,0 +1,26 @@
+id: htn_planning
+name: Hierarchical task network planning
+aliases:
+- HTN
+- hierarchical decomposition
+kind: technique
+category: planning
+solves:
+- break a big job like 'organize a conference' into sub-tasks, then into concrete steps
+- plan at a high level first and fill in details only when needed
+use_when: the task has a natural hierarchy of sub-goals
+avoid_when: ''
+related:
+- partial_order_planning
+- strips_planning
+sources:
+  lectures:
+  - file: B551/L07
+    slides: 70-72
+  homework: []
+courses:
+- B551
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

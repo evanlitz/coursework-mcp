@@ -1,0 +1,30 @@
+id: feature_selection
+name: Feature selection
+aliases: []
+kind: technique
+category: data preparation
+solves:
+- too many input columns, many of them probably useless noise
+- 'garbage in, garbage out: want to keep only the inputs that actually matter'
+- need a smaller, more interpretable set of inputs
+use_when: many candidate inputs of unknown usefulness
+avoid_when: ''
+related:
+- lasso_regression
+- feature_importance
+- pca
+sources:
+  lectures:
+  - file: P556/L02
+    slides: '30'
+  - file: P556/L06
+    slides: '23'
+  - file: P556/L11
+    slides: '14'
+  homework: []
+courses:
+- P556
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

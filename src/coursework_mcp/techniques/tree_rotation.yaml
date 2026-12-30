@@ -1,0 +1,28 @@
+id: tree_rotation
+name: Tree rotation
+aliases:
+- left rotate
+- right rotate
+kind: technique
+category: data structures
+solves:
+- rebalance a lopsided search tree locally without breaking its ordering
+- restore balance after an insert or delete by re-hanging a few pointers
+use_when: maintaining a balanced search tree
+avoid_when: ''
+related:
+- red_black_tree
+- binary_search_tree
+sources:
+  lectures:
+  - file: B505/L10
+    slides: 27-29,31
+  homework:
+  - file: B505/hw5
+    problem: building a red-black tree by hand
+courses:
+- B505
+coverage: taught
+evidence: assignment
+known: true
+status: reviewed

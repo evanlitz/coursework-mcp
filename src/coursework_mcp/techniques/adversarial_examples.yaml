@@ -1,0 +1,24 @@
+id: adversarial_examples
+name: Adversarial examples
+aliases: []
+kind: concept
+category: machine learning
+solves:
+- a few stickers on a stop sign make the image classifier read it as something else
+- tiny changes a person wouldn't notice flip my model's prediction
+use_when: assessing robustness of a vision or ML model before deployment
+avoid_when: ''
+related:
+- convolutional_neural_network
+- interpretability
+sources:
+  lectures:
+  - file: B551/L01
+    slides: 48-49
+  homework: []
+courses:
+- B551
+coverage: mentioned
+evidence: lecture
+known: false
+status: reviewed

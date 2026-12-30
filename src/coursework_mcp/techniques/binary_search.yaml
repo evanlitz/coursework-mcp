@@ -1,0 +1,26 @@
+id: binary_search
+name: Binary search
+aliases: []
+kind: technique
+category: searching
+solves:
+- find a value in a big ordered list without checking every element
+- repeatedly cut the range in half until the target is found
+use_when: data is sorted and supports random access
+avoid_when: data is unsorted
+related:
+- binary_search_tree
+- sorting_algorithm_selection
+sources:
+  lectures:
+  - file: B505/L07
+    slides: '2'
+  - file: B505/L10
+    slides: '2'
+  homework: []
+courses:
+- B505
+coverage: mentioned
+evidence: lecture
+known: false
+status: reviewed

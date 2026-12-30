@@ -1,0 +1,37 @@
+id: retrieval_augmented_generation
+name: Retrieval-augmented generation
+aliases:
+- RAG
+kind: technique
+category: llms
+solves:
+- ask questions about files the model has never seen, and leave its weights alone
+- the model's knowledge is out of date and I need answers grounded in my own documents
+- answers must cite where the information came from
+- pull the most relevant passages from a document store and have the model answer with citations
+use_when: answers depend on a document collection that changes
+avoid_when: 'your search over the documents is poor: the model will answer from whatever it was handed'
+related:
+- embeddings
+- cosine_similarity
+- context_window
+- llm_agents
+- graphrag
+sources:
+  lectures:
+  - file: P556/L15
+    slides: '19'
+  - file: P556/L18
+    slides: '26'
+  - file: B551/L11
+    slides: '25'
+  homework:
+  - file: P556/hw3
+    problem: chatbot that answers from lecture slides
+courses:
+- B551
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

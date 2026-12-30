@@ -1,0 +1,27 @@
+id: stratified_sampling
+name: Stratified train/validation/test split
+aliases:
+- stratify
+kind: technique
+category: model selection
+solves:
+- one class ends up overrepresented in my test set just by random chance
+- want every subset to keep the same mix of categories as the full dataset
+use_when: classification data where class proportions matter
+avoid_when: ''
+related:
+- train_test_split
+- cross_validation
+sources:
+  lectures: []
+  homework:
+  - file: P556/hw2
+    problem: predicting the age of abalone
+  - file: P556/hw2
+    problem: classifying rocks
+courses:
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

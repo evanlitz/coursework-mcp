@@ -1,0 +1,29 @@
+id: backpropagation
+name: Backpropagation
+aliases: []
+kind: technique
+category: neural networks
+solves:
+- figure out how much each weight in a multi-layer network contributed to the error
+- train all the weights of a layered network by passing the error backward
+- compute gradients for every parameter in a deep network efficiently
+- find network weights that minimize error when there are hidden layers
+use_when: training any layered differentiable model
+avoid_when: 'all hidden weights start at the same value: training fails, so initialize them randomly'
+related:
+- gradient_descent
+- multilayer_perceptron
+sources:
+  lectures:
+  - file: P556/L16
+    slides: 9-11
+  - file: B551/L10
+    slides: '86'
+  homework: []
+courses:
+- B551
+- P556
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

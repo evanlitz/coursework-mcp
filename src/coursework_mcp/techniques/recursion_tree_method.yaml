@@ -1,0 +1,30 @@
+id: recursion_tree_method
+name: Recursion-tree method
+aliases:
+- recursion tree
+kind: technique
+category: analysis
+solves:
+- estimate total work by adding up the cost at every level of the call tree
+- the recursive calls split the input unevenly, like 90/10, and I still need the overall running time
+- figure out how deep the chain of nested calls goes before reaching the smallest case
+use_when: subproblem sizes are uneven or you need a guess for a recurrence
+avoid_when: ''
+related:
+- recurrence_relations
+- master_theorem
+- substitution_method
+- divide_and_conquer
+sources:
+  lectures:
+  - file: B505/L07
+    slides: 17-18
+  homework:
+  - file: B505/hw2
+    problem: recursion tree for a three-way split
+courses:
+- B505
+coverage: taught
+evidence: assignment
+known: true
+status: reviewed

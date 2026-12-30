@@ -1,0 +1,36 @@
+id: early_stopping
+name: Early stopping
+aliases:
+- EarlyStopping callback
+kind: technique
+category: regularization
+solves:
+- validation error starts rising while training error keeps falling
+- don't know how many training rounds or how many added trees to use
+- stop training automatically when it stops improving and keep the best version
+use_when: iterative training with a validation set
+avoid_when: 'noisy validation curves from stochastic or mini-batch training: wait until the error has stayed above its minimum for a while, then roll back'
+related:
+- overfitting
+- gradient_boosting
+sources:
+  lectures:
+  - file: P556/L06
+    slides: 27-28
+  - file: P556/L11
+    slides: '21'
+  - file: P556/L17
+    slides: '20'
+  homework:
+  - file: P556/hw1
+    problem: predicting happiness scores
+  - file: P556/hw2
+    problem: classifying rocks
+  - file: P556/hw3
+    problem: fine-tuning a chatbot on lecture questions
+courses:
+- P556
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

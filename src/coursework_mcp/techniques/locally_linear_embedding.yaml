@@ -1,0 +1,26 @@
+id: locally_linear_embedding
+name: Locally linear embedding
+aliases:
+- LLE
+kind: technique
+category: dimensionality reduction
+solves:
+- flatten a curled-up surface while keeping each point's relationship to its neighbors
+- squashing the data flat piles distant parts on top of each other
+use_when: smooth manifolds, small to medium data
+avoid_when: 'very large datasets: cost grows with the square of the row count'
+related:
+- kernel_pca
+sources:
+  lectures:
+  - file: P556/L12
+    slides: 7-15,32-36
+  - file: P556/L02
+    slides: 10-12
+  homework: []
+courses:
+- P556
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

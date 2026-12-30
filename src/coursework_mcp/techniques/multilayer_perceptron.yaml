@@ -1,0 +1,38 @@
+id: multilayer_perceptron
+name: Multilayer perceptron (deep neural network)
+aliases:
+- MLP
+- deep neural network
+- artificial neural network
+- neural network
+kind: technique
+category: neural networks
+solves:
+- need a flexible model that can learn very complicated input-output relationships
+- learn a curved or multi-part decision boundary that one straight line can't capture
+- predict a number or a category from many raw inputs like image pixels
+- predict an outcome from many inputs when I can't write down how they combine
+use_when: lots of data and complex patterns
+avoid_when: ''
+related:
+- backpropagation
+- activation_functions
+- perceptron
+- wide_and_deep
+- convolutional_neural_network
+sources:
+  lectures:
+  - file: P556/L16
+    slides: 2,6,8
+  - file: P556/L17
+    slides: 3-9
+  - file: B551/L10
+    slides: 85,88
+  homework: []
+courses:
+- B551
+- P556
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

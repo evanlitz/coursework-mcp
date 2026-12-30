@@ -1,0 +1,30 @@
+id: anomaly_detection
+name: Anomaly detection
+aliases:
+- outlier detection
+kind: technique
+category: anomaly detection
+solves:
+- flag fraudulent transactions that look unlike normal ones
+- pick out faulty sensors when I know roughly what share of them fail
+- clean out odd rows so they don't distort the model I train next
+use_when: normal behavior is plentiful and anomalies are rare
+avoid_when: ''
+related:
+- gaussian_mixture_model
+- k_means
+sources:
+  lectures:
+  - file: P556/L14
+    slides: 21-22
+  - file: P556/L02
+    slides: 10-12,14
+  - file: P556/L13
+    slides: '4'
+  homework: []
+courses:
+- P556
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

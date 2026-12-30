@@ -1,0 +1,30 @@
+id: hash_table
+name: Hash table
+aliases:
+- hashing
+kind: technique
+category: data structures
+solves:
+- scanning a list to find a record is too slow and I want near-constant-time lookups by key
+- map a huge space of possible keys into a small array without wasting memory
+- quickly check whether I have already seen an item before
+use_when: you need fast insert, lookup and delete by key and do not need ordering
+avoid_when: ''
+related:
+- chaining
+- load_factor
+- division_hashing
+- multiplication_hashing
+- direct_address_table
+- cryptographic_hashing
+sources:
+  lectures:
+  - file: B505/L09
+    slides: 1-2,4-6,8
+  homework: []
+courses:
+- B505
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

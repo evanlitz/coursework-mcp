@@ -1,0 +1,28 @@
+id: environment_types
+name: Task environment types
+aliases: []
+kind: concept
+category: agents
+solves:
+- figure out whether my program can see everything it needs or has to guess about hidden parts of the world
+- decide if each decision stands alone or if earlier choices change what happens later
+- the world keeps changing while my program is still thinking
+- pick an approach based on whether actions always have the same outcome
+use_when: classifying a problem before choosing search, planning, logic or probabilistic methods
+avoid_when: ''
+related:
+- peas_task_specification
+- rational_agent
+sources:
+  lectures:
+  - file: B551/L01
+    slides: 90-94
+  - file: B551/L07
+    slides: 21-25
+  homework: []
+courses:
+- B551
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

@@ -1,0 +1,29 @@
+id: hidden_markov_model
+name: Hidden Markov model
+aliases:
+- HMM
+kind: technique
+category: sequences
+solves:
+- infer a hidden sequence (like word types or locations) from noisy observations over time
+- tag each word in a sentence with its grammatical role
+- work out which room each photo in a photo stream was taken in using order as a clue
+use_when: a hidden state evolves step by step and each step emits something observable
+avoid_when: ''
+related:
+- markov_chain
+- viterbi
+- bayesian_network
+sources:
+  lectures:
+  - file: B551/L09
+    slides: 54-61,74-80
+  homework:
+  - file: B551/hw3
+    problem: tagging words with their part of speech
+courses:
+- B551
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

@@ -1,0 +1,32 @@
+id: bayesian_network
+name: Bayesian network
+aliases:
+- Bayes net
+- Bayesian belief network
+- BBN
+kind: technique
+category: probability
+solves:
+- model how several causes and symptoms influence each other without a giant table of every combination
+- estimate the chance of a burglary given which neighbors called
+- capture an expert's knowledge of cause and effect as a diagram with probabilities
+use_when: variables have a known cause-effect structure with many conditional independencies
+avoid_when: 'everything is independent given the class: naive_bayes is enough'
+related:
+- naive_bayes
+- conditional_independence
+- hidden_markov_model
+- bayes_rule
+sources:
+  lectures:
+  - file: B551/L09
+    slides: 5-27
+  homework:
+  - file: B551/hw3
+    problem: tagging words with their part of speech
+courses:
+- B551
+coverage: taught
+evidence: assignment
+known: true
+status: reviewed

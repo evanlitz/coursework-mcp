@@ -1,0 +1,25 @@
+id: adaboost
+name: AdaBoost
+aliases:
+- adaptive boosting
+kind: technique
+category: ensembles
+solves:
+- combine many weak rules into a strong one by focusing on the cases earlier ones got wrong
+- the model keeps missing a particular subset of hard examples
+use_when: simple base learners that underfit
+avoid_when: ''
+related:
+- gradient_boosting
+- decision_tree
+sources:
+  lectures:
+  - file: P556/L11
+    slides: 15-16
+  homework: []
+courses:
+- P556
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

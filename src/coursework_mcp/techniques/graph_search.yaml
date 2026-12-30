@@ -1,0 +1,29 @@
+id: graph_search
+name: Graph search (closed set)
+aliases: []
+kind: technique
+category: search
+solves:
+- my search keeps revisiting the same states and the work grows exponentially
+- remember which states were already expanded so they are never expanded twice
+use_when: the state space has many paths to the same state
+avoid_when: ''
+related:
+- tree_search
+- a_star
+- admissible_heuristic
+sources:
+  lectures:
+  - file: B551/L03
+    slides: 33-38
+  homework:
+  - file: B551/hw1
+    problem: US road trip planner
+  - file: B551/hw2
+    problem: robot planning with a key and locked doors
+courses:
+- B551
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

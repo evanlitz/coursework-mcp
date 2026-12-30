@@ -1,0 +1,36 @@
+id: rlvr
+name: Reinforcement learning with verifiable rewards
+aliases:
+- RL with verifiable rewards (GRPO)
+- RLVR
+kind: technique
+category: generative ai
+solves:
+- train a model to reason using automatic checkers like unit tests instead of human ratings
+- improve a model on math or code where answers can be checked automatically
+- score several sampled answers to the same prompt against each other to decide which to reinforce
+- favor the sampled answers that scored higher than the others for the same prompt, with no judge model
+use_when: a program can mark each answer right or wrong, as with code or math
+avoid_when: 'answers have no known solution or tests to check against: use rlhf if you have human rankings of answer pairs'
+related:
+- rlhf
+- generate_and_test
+- reinforcement_learning
+- chain_of_thought
+- pretraining_finetuning
+sources:
+  lectures:
+  - file: B551/L11
+    slides: 28-29,27
+  - file: P556/L15
+    slides: 10-11
+  - file: P556/L18
+    slides: '24'
+  homework: []
+courses:
+- B551
+- P556
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

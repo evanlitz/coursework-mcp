@@ -1,0 +1,24 @@
+id: expectiminimax
+name: Expectiminimax
+aliases: []
+kind: technique
+category: games
+solves:
+- plan moves in a game where dice rolls or card draws decide part of what happens
+- average over random outcomes instead of assuming the worst one
+use_when: an adversarial game includes chance events with known probabilities
+avoid_when: 'no randomness: plain minimax'
+related:
+- minimax
+- expected_utility
+sources:
+  lectures:
+  - file: B551/L05
+    slides: 43-46
+  homework: []
+courses:
+- B551
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

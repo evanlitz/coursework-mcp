@@ -1,0 +1,26 @@
+id: prompt_engineering
+name: Prompt engineering
+aliases: []
+kind: technique
+category: generative ai
+solves:
+- the model keeps making invalid moves and I want to know which instructions help
+- compare several wordings of the request on the same test cases to pick the best one
+- answers vary from run to run so each version needs to be tried several times
+use_when: a fixed pre-trained model must be steered without retraining
+avoid_when: 'the output must be guaranteed correct: add a checker (generate_and_test)'
+related:
+- in_context_learning
+- chain_of_thought
+- structured_output_parsing
+sources:
+  lectures: []
+  homework:
+  - file: B551/hw3
+    problem: getting an LLM to play Notakto
+courses:
+- B551
+coverage: taught
+evidence: implemented
+known: true
+status: reviewed

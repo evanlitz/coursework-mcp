@@ -1,0 +1,26 @@
+id: memoization
+name: Memoization (top-down DP)
+aliases:
+- top-down approach
+- memoized recursion
+kind: technique
+category: design paradigms
+solves:
+- keep my natural recursive code but stop it from solving the same subcase twice
+- cache results of an expensive function keyed by its arguments
+use_when: the recursive formulation is natural and only some subproblems are actually needed
+avoid_when: ''
+related:
+- dynamic_programming
+- bottom_up_tabulation
+sources:
+  lectures:
+  - file: B505/L04
+    slides: 12,15-17
+  homework: []
+courses:
+- B505
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed

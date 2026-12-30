@@ -1,0 +1,27 @@
+id: reactive_planning
+name: Reactive planning
+aliases: []
+kind: technique
+category: planning
+solves:
+- the world changes too fast for a full plan made in advance to stay valid
+- interleave deciding and acting, moving step by step toward the goal using what's seen now
+- layer simple behaviors so higher layers override lower ones
+- keep several ready-made ways to do a task and pick one based on the current situation
+use_when: the environment is uncertain, changing or too complex to model fully
+avoid_when: 'the world is fully known and only the agent changes it: deliberative planning can build a complete plan up front'
+related:
+- reflex_agent
+- partial_order_planning
+- htn_planning
+sources:
+  lectures:
+  - file: B551/L07
+    slides: 105-112,113-124,23-25
+  homework: []
+courses:
+- B551
+coverage: taught
+evidence: lecture
+known: true
+status: reviewed
