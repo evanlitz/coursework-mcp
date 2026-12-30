@@ -112,7 +112,7 @@ I also asked Claude 21 clear-cut questions, none from the sealed set, each in a 
 - It only knows three courses, so plenty of good techniques are missing on purpose.
 - You can't open the slides. They belong to my instructors, so the server gives you lecture and slide numbers but no course text. The code has an optional `COURSEWORK_SLIDES` setting that lets my own copy read them, but it needs files I haven't published. The descriptions were written for this project, not copied from the slides.
 - Claude is the only assistant I've tested this much. Others may not ask first as reliably.
-- It runs on Windows and Linux. Macs should work, but I haven't tried one. On an Intel Mac, use `uvx --python 3.12 coursework-mcp`. Windows on ARM and Alpine Linux won't install easily.
+- It runs on Windows, Linux and Macs with an Apple chip. I haven't tried an Intel Mac, but `uvx --python 3.12 coursework-mcp` should work there. Windows on ARM and Alpine Linux won't install easily.
 
 This is a personal project, not connected to the courses or endorsed by their instructors.
 
