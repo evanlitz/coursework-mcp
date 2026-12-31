@@ -1,5 +1,9 @@
 # Coursework MCP
 
+
+https://github.com/user-attachments/assets/da05d650-70ed-4a34-a81f-2fa125eb473f
+
+
 <!-- mcp-name: io.github.evanlitz/coursework-mcp -->
 
 Whenever I use LLMs, I find it difficult to steer/guide them toward what I've learned in my studies. So I created an MCP server that tells an AI assistant what I've studied, and how to relate to it and retrieve relevant information! When it helps with my code, it looks for a technique from my graduate courses first and cites the lecture. If the best tool is something those courses didn't cover, it's told to ask before using it.
