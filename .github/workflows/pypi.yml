@@ -27,6 +27,8 @@ jobs:
           VERSION: ${{ inputs.version }}
       - run: uv run --locked pytest
       - run: uv build
+      # People who install this get the newest libraries, not the ones in uv.lock.
+      - run: uv run --upgrade pytest
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: dist

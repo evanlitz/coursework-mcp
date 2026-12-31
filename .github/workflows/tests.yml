@@ -1,6 +1,10 @@
 name: Tests
 
-on: [push, pull_request]
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "0 12 * * 1" # Every Monday, in case a new library version breaks the server.
 
 permissions:
   contents: read
@@ -20,3 +24,5 @@ jobs:
           python-version: ${{ matrix.python }}
       - run: uv run --locked pytest
       - run: uv build
+      # People who install this get the newest libraries, not the ones in uv.lock.
+      - run: uv run --upgrade pytest

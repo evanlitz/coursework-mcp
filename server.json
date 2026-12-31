@@ -7,12 +7,12 @@
     "url": "https://github.com/evanlitz/coursework-mcp",
     "source": "github"
   },
-  "version": "0.1.1",
+  "version": "0.1.2",
   "packages": [
     {
       "registryType": "pypi",
       "identifier": "coursework-mcp",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "runtimeHint": "uvx",
       "runtimeArguments": [
         { "type": "named", "name": "--python", "value": "3.12" }
